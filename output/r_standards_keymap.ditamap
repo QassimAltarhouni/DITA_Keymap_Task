@@ -1,0 +1,1490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<!-- Generated automatically on 2025-10-08 10:34:11 -->
+<map>
+  <title>Standards and Documentation Key Definitions</title>
+  <keydef keys="std-abnt-nbr-15603-1">
+    <topicmeta>
+      <keywords>
+        <keyword>ABNT-NBR 15603-1:2008</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-abnt-nbr-15603-2">
+    <topicmeta>
+      <keywords>
+        <keyword>ABNT-NBR 15603-2:2007</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-aes-2id">
+    <topicmeta>
+      <keywords>
+        <keyword>AES-2id</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-aes-4">
+    <topicmeta>
+      <keywords>
+        <keyword>AES-4-2009</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-aes3">
+    <topicmeta>
+      <keywords>
+        <keyword>AES3-2009 (r2014)</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-aes2-2012">
+    <topicmeta>
+      <keywords>
+        <keyword>AES2-2012</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-aes71-2018">
+    <topicmeta>
+      <keywords>
+        <keyword>AES71-2018</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_arib-std-b21">
+    <topicmeta>
+      <keywords>
+        <keyword>ARIB STD-B21</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_arib-std-b67">
+    <topicmeta>
+      <keywords>
+        <keyword>ARIB STD-B67</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a52">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/52</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a53-3">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/53 Part 3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_long-atsc-a53-3-2023-02">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/53 Part 3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a53-5">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/53 Part 5</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a53-6">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/53 Part 6</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a65">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/65</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a85">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/85</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a85-2013">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/85</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a300">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/300</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a331">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/331</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a332">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/332</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a341">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/341</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a342-1">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/342 Part 1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a342-2">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/342 Part 2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_atsc-a344">
+    <topicmeta>
+      <keywords>
+        <keyword>ATSC A/344</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861-e">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861-E</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cta-861-f">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861-H</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861-g">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861-G</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861-i">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861-I</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861-1">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861.1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cea-861-2">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861.2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cta-861-3">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861.3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cta-861-3a">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861.3-A</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cta-861-4">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-861.4</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cea-ceb11-b">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-CEB11-C</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cta-ceb32.4">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-CEB32.4</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-cta-ceb32.5">
+    <topicmeta>
+      <keywords>
+        <keyword>CTA-CEB32.5</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_cta-2034-a">
+    <topicmeta>
+      <keywords>
+        <keyword>ANSI/CTA-2034-A</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_dash-iop-1-1">
+    <topicmeta>
+      <keywords>
+        <keyword>DASH-IF IOP for ATSC 3.0</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-dvb-a038">
+    <topicmeta>
+      <keywords>
+        <keyword>DVB Document A038</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-dvb-a157">
+    <topicmeta>
+      <keywords>
+        <keyword>DVB Document A157</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_ebu-r-128">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU R 128</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_ebu-r-128s2">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU R 128s2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ebu-r-103">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU R 103</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ebu-tech-3285-s6">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU Tech 3285 suppl.6</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ebu-tech-3341">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU Tech 3341</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ebu-tech-3344">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU Tech 3344</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ebu-tech-3364">
+    <topicmeta>
+      <keywords>
+        <keyword>EBU Tech 3364</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-3gpp-ts-26234">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI 3GPP TS 26.234</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-en-300-468">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI EN 300 468</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-101154">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 101 154</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-102366">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 366</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-ts-102366-dvb">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 366</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-102366-E">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 366</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-102366-F">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 366</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-102796">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 796</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-102822">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 102 822-3-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-103-190">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 190</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-103-190-1">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 190-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-103-190-1-141">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 190-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-103-190-2">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 190-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_etsi-ts-103-190-2-131">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 190-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-ts-103-285">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 285</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-ts-103-285-131">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 285</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-ts-103-420">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 420</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-ts-103-572-111">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI TS 103 572</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-etsi-gs-ccm-001">
+    <topicmeta>
+      <keywords>
+        <keyword>ETSI GS CCM 001 v1.1.1 (2017-02)</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_hku-grimm">
+    <topicmeta>
+      <keywords>
+        <keyword>Recommendation for Loudness Normalization by Music Streaming Services</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-dp-1">
+    <topicmeta>
+      <keywords>
+        <keyword>DP version 1, revision 4a</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-dp-usbc">
+    <topicmeta>
+      <keywords>
+        <keyword>DP on USB-C</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-1_4b">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 1.4b</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_0a">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.0a</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_0b">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.0b</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_1">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_1a">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.1a</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_1b">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.1b</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-hdmi-2_2">
+    <topicmeta>
+      <keywords>
+        <keyword>HDMI 2.2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60050-151">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60050-151:2001</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60263">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60263:1982</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-1:1985</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-2">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-2:1987</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-3">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-3:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-5">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-5:2003</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-11">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-11:1987</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-12">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-12:1987</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60268-14">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60268-14:1980</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60958-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60958-1:2008</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60958-3">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60958-3:2006</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-60958-4">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 60958-4:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61260-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61260-1:2014</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61260-2">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61260-2:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61260-3">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61260-3:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61606-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61606-1:2009</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61606-2">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61606-2:2009</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61672-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61672-1:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61672-2">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61672-2:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-1">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-1:2007</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-2">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-2:2007</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-3">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-3:2017</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-6">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-6</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-9">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-9:2017</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-9-2017">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-9:2017</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iec-61937-11">
+    <topicmeta>
+      <keywords>
+        <keyword>IEC 61937-11</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-ieee-754-2008">
+    <topicmeta>
+      <keywords>
+        <keyword>IEEE 754-2008</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_ieee-1329-2010">
+    <topicmeta>
+      <keywords>
+        <keyword>IEEE 1329-2010</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_ietf-bcp47">
+    <topicmeta>
+      <keywords>
+        <keyword>IETF BCP 47</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-639-2">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO 639-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-9899">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 9899:2011</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-9899-1999">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 9899:1999</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-9899-1990">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 9899:1990</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-11664-2-2007">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO 11664-2:2007</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-13818-1">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 13818-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-13818-7-2003">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 13818‐7</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-13818-7-2006">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 13818‐7</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-13818-201x">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 13818-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-14496-10">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-10</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-14496-10-2014">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-10</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-14496-12-2012">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-12</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-14496-12-2022">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-12</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-14496-12-2025">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-12</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-14496-14-2003">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-14</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-14496-14-2020">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-14</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-14496-15">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-15</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-14496-15-amend">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-15</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-14496-34-2025">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 14496-34</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-23000-19-2020">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23000-19</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-23001-7-2011">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23001-7</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-23001-7-2023">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23001-7</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-iso-iec-23003-3-2012">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23003-3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23003-4-2020">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23003-4</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23003-4-2020_amd2">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23003-4:2020/Amd 2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23008-2">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23008-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23008-3">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23008-3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23008-5">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23008-5</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23009-1-2012">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23009-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23009-1-2022">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23009-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23009-1-2025">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23009-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23009-2-2014">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23009-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23091-1-2018">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23091-3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23091-2-2025">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23091-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-iec-23091-3-2018">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO/IEC 23091-3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-3741">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO 3741</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-3744">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO 3744</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_iso-3745">
+    <topicmeta>
+      <keywords>
+        <keyword>ISO 3745</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bs-468">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BS.468</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-r-bt-601">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BT.601</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-r-bt-709">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BT.709</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-t-x677">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-T X.677 (09-2004)</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-doc-6b344e">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Documentation 6B/344-E</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bs-2094">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BS.2094-0</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bs-2094-1">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BS.2094-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bt1886">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BT.1886</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bt2020">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BT.2020</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-abbr-bt2020">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BT.2020</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-r-bt2076">
+    <topicmeta>
+      <keywords>
+        <keyword>Recommendation ITU-R BS.2076</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bs2168-0">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BS.2168-0</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bt2100">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R Recommendation BT.2100-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bt2390">
+    <topicmeta>
+      <keywords>
+        <keyword>Report ITU-R BT.2390</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_itu-r-bs-1770">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BS.1770-4</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-t-h.264">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-T H.264</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-t-h.265">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-T H.265</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-t-h.273">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-T H.273</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-r-bs.775-3">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-R BS.775-3</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-itu-t-sh">
+    <topicmeta>
+      <keywords>
+        <keyword>ITU-T, Series H, Supplement 18</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_rfc-6381">
+    <topicmeta>
+      <keywords>
+        <keyword>RFC 6381</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_nordig_receiver_reqs_2018">
+    <topicmeta>
+      <keywords>
+        <keyword>NorDig Unified Requirements:2019</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_nordig_rules_op_2022">
+    <topicmeta>
+      <keywords>
+        <keyword>NorDig Rules of Operation</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_SCTE_214_1">
+    <topicmeta>
+      <keywords>
+        <keyword>SCTE 214-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-rdd-6-2008">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE RDD 6</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-rdd-19">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE RDD 19</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-rp-168">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE RP 168</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_rp-431-2-2011">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE RP-431-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-259">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 259</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-299-1-2009">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 299-1</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-299-2-2010">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 299-2</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte-st-302M-2007">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE 302M</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-smpte-319m-2000">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 319M</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_336M">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 336M</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_337">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 337</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_338m">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 338M</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_339m">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 339M</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_340">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 340</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_377_41">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 377-41</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_378_2004">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 378:2004</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_379_2_2010">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 379-2:2010</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_422_2014">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 422:2014</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_428_3_2006">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 428-3:2006</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_429_2_2013">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 429-2:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_429_18_2019">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 429-18:2019</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_429_19_2019">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 429-19:2019</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2020_1_2008">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE 2020-1:2008</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2067_2">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2067-2:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2067_3">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2067-3:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2067_5">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2067-5:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2067_20_2013">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2067-20:2013</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2067_201">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2067-201:2019</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2084_2014">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2084:2014</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2086">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2086:2018</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2094">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST2094-10:2015</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2094_1">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST2094-1:2016</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2094_10_1">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST2094-10:2021</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2098_2">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2098-2:2018</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_432_1">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE EG 432-1:2010</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2101">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2101:2015</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_2110_30">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2110-30:2017</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_31">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2110-31:2022</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_41">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE ST 2110-41:2024</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_272m_2004">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE 272M-2004</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std_smpte_291m_2006">
+    <topicmeta>
+      <keywords>
+        <keyword>SMPTE 291M-2006</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-eedid">
+    <topicmeta>
+      <keywords>
+        <keyword>VESA E-EDID standard</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-china-loudness">
+    <topicmeta>
+      <keywords>
+        <keyword>GY/T 282-2014</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="std-australia-loudness">
+    <topicmeta>
+      <keywords>
+        <keyword>OP-59</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+</map>

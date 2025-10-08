@@ -1,0 +1,1682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="reference_v2m_xym_gk" xml:lang="en-US">
+	<title>Standards and <keyword keyref="company-short"/> documentation</title>
+	<shortdesc id="shortdesc_xq5_4rh_2w">This documentation supplements the information presented in
+		this guide.</shortdesc>
+	<refbody>
+		<section>
+			<ul>
+				<!-- ######### STANDARDS ######### -->
+				<!-- ######### ABNT ######### -->
+				<li id="std-long-abnt-nbr-15603-1">
+					<keyword id="std-abnt-nbr-15603-1">ABNT-NBR 15603-1:2008</keyword>,
+						<cite>Digital Terrestrial Television—Multiplexing and Service Information
+						(SI)—Part 1: SI for digital broadcasting systems</cite>, available from
+						<xref href="https://abnt.org.br/" format="html" scope="external"/>.</li>
+				<li id="std-long-abnt-nbr-15603-2">
+					<keyword id="std-abnt-nbr-15603-2">ABNT-NBR 15603-2:2007</keyword>,
+						<cite>Digital Terrestrial Television—Multiplexing and Service Information
+						(SI)—Part 2: Data Structure and Definitions of Basic Information of
+						SI</cite>, available from <xref href="https://abnt.org.br/" format="html"
+						scope="external"/>.</li>
+				<!--######### AES #########-->
+				<li id="std-long-aes-2id">
+					<keyword id="std-aes-2id">AES-2id</keyword>, <cite>AES Standard for Digital
+						Audio Engineering—Coaxial Cable Adapters and Equalizer
+						Characterization</cite>, Annex C, available from <xref
+						href="https://aes2.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-aes-4">
+					<keyword id="std-aes-4">AES-4-2009</keyword>, <cite>AES Standard for Digital
+						Audio Engineering—Coaxial Transmission</cite>, Annex D (normative),
+					available from <xref href="https://aes2.org/" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-aes3">
+					<keyword id="std-aes3">AES3-2009 (r2014)</keyword>, <cite>AES Standard for
+						Digital Audio Engineering—Serial Transmission Format for Two-Channel
+						Linearly Represented Digital Audio Data</cite>, Annex C, available from
+						<xref href="https://aes2.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-aes2-2012">
+					<keyword id="std-aes2-2012">AES2-2012</keyword>, <cite>AES Standard for
+						Acoustics—Methods of Measuring and Specifying the Performance of
+						Loudspeakers for Professional Applications—Drive Units</cite>, available
+					from <xref href="https://aes2.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-aes71-2018">
+					<keyword id="std-aes71-2018">AES71-2018</keyword>, <cite>AES Standard for
+						Loudness of Over the Top Television and Online Video Distribution</cite>,
+					available from <xref href="https://aes2.org" format="html" scope="external"
+					/>.</li>
+				<!-- ######### ARIB ######### -->
+				<li id="std-long-arib-std-b21">
+					<keyword id="std_arib-std-b21">ARIB STD-B21</keyword>, <cite>Receiver for
+						Digital Broadcasting (Desirable Specifications)</cite>, available from <xref
+						href="https://www.arib.or.jp/" format="html" scope="external"/>.</li>
+				<li id="std-long-arib-std-b67">
+					<keyword id="std_arib-std-b67">ARIB STD-B67</keyword>, July 3, 2015,
+						<cite>Essential Parameter Values for the Extended Image Dynamic Range
+						Television (EIDRTV) System for Program Production</cite>, available from
+						<xref href="https://www.arib.or.jp/" format="html" scope="external"/>.</li>
+				<!-- ######### ATSC ######### -->
+				<li id="std-long-atsc-a52"><keyword id="std_atsc-a52">ATSC A/52</keyword>:2018,
+						<cite>Digital Audio Compression Standard (AC-3, E-AC-3)</cite>, available
+					from <xref href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a53-3"><keyword id="std_atsc-a53-3">ATSC A/53 Part
+					3</keyword>:2013, <cite>ATSC Digital Television Standard—Service Multiplex and
+						Transport Subsystem Characteristics</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a53-3-2023-02"><keyword id="std_long-atsc-a53-3-2023-02">ATSC
+						A/53 Part 3</keyword>:2023-02, <cite>ATSC Digital Television
+						Standard—Service Multiplex and Transport Subsystem Characteristics</cite>,
+					available from <xref href="https://www.atsc.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-atsc-a53-5"><keyword id="std_atsc-a53-5">ATSC A/53 Part
+					5</keyword>:2010, <cite>AC-3 System Characteristics</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a53-6"><keyword id="std_atsc-a53-6">ATSC A/53 Part
+					6</keyword>:2013, <cite>Enhanced AC-3 System Characteristics</cite>, available
+					from <xref href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a65"><keyword id="std_atsc-a65">ATSC A/65</keyword>:2009,
+						<cite>ATSC Standard: Program and System Information Protocol for Terrestrial
+						Broadcast and Cable</cite>, available from <xref href="https://www.atsc.org"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a85"><keyword id="std_atsc-a85">ATSC A/85</keyword>:2011,
+						<cite>ATSC Recommended Practice: Techniques for Establishing and Maintaining
+						Audio Loudness for Digital Television</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a85-2013"><keyword id="std_atsc-a85-2013">ATSC
+					A/85</keyword>:2013, <cite>ATSC Recommended Practice: Techniques for
+						Establishing and Maintaining Audio Loudness for Digital Television</cite>,
+					available from <xref href="https://www.atsc.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-atsc-a300"><keyword id="std_atsc-a300">ATSC A/300</keyword>:2020,
+						<cite>ATSC Standard: ATSC 3.0 System</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a331"><keyword id="std_atsc-a331">ATSC A/331</keyword>:2021,
+						<cite>ATSC Standard: Signaling, Delivery, Synchronization, and Error
+						Protection</cite>, available from <xref href="https://www.atsc.org"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a332"><keyword id="std_atsc-a332">ATSC
+					A/332</keyword>:2022-03, <cite>ATSC Standard: Service Announcement</cite>,
+					available from <xref href="https://www.atsc.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-atsc-a341"><keyword id="std_atsc-a341">ATSC A/341
+					</keyword>:2023-03, <cite>ATSC Standard: Video – HEVC</cite>, available from
+						<xref href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a342-1"><keyword id="std_atsc-a342-1">ATSC A/342 Part
+						1</keyword>:2017, <cite>Audio Common Elements</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a342-2"><keyword id="std_atsc-a342-2">ATSC A/342 Part
+						2</keyword>:2017, <cite>AC-4 system</cite>, available from <xref
+						href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<li id="std-long-atsc-a54a"><keyword>ATSC Recommended Practice A/54A</keyword>:
+						<cite>Guide to the Use of the ATSC Digital Television Standard</cite>,
+					available from <xref href="https://www.atsc.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-atsc-a344"><keyword id="std_atsc-a344">ATSC
+						A/344</keyword>:<cite>ATSC 3.0 Interactive Content</cite>, available from
+						<xref href="https://www.atsc.org" format="html" scope="external"/>.</li>
+				<!-- ######### CTA ######### -->
+				<li id="std-long-cea-861">
+					<keyword id="std_cea-861">CTA-861</keyword>, <cite>A DTV Profile for
+						Uncompressed High Speed Digital Interfaces</cite>
+				</li>
+				<!-- ######### CTA ######### -->
+				<!-- CEA / CTA 861 publication history. @cwolf
+					Letter versions include all previous amendments (number versions) and errata.
+					CEA-861 (Jan. 2001)
+					CEA-861-A (Dec. 2001)
+					CEA-861-B (May 2002)
+						CEA-861-B Errata (Nov. 2004)
+					CEA-861-C (Aug. 2005)
+					CEA-861-D (Jul. 2006)
+					CEA-861-E (Mar. 2008)
+						CEA-861-E Errata 1st (Apr. 2009) [Bar Data Normalization]
+						CEA-861.1, Audio Format Extensions (Aug. 2010)
+						CEA-861-E Errata 2nd (Jul. 2011) [PR+1 Issue]
+					CEA-861-F (May 2013)
+						CTA-861.3, HDR Static Metadata Extensions (Jan 2015)
+						CTA-861.2, Advanced Audio Extensions (August 2015)
+						CTA-861-F Errata (May 2016)
+						CTA-861.3-A, HDR Static Metadata Extensions (June 2016)
+					CTA-861-G (Nov 2016)
+						CTA-861-G Errata (Sept 2017)
+						CTA-861-G Errata (June 2018)
+						CTA-861.5, Audio Extensions (August 2018)
+						CTA-861.4, Updates to HDR Dynamic Metadata Signaling (March 2019)
+					CTA-861-H (December 2020)
+						CTA 861.6 (February 2022)
+					CTA-861-I (February 2023)
+						CTA-861-I Erratum (May 2023)
+						CTA-861.7, Improvements to CTA-861-I (June 2024)
+					CTA-861-J (expected: late 2025)
+				-->
+				<li id="std-long-cea-861-e">
+					<keyword id="std_cea-861-e">CTA-861-E</keyword>, <cite>A DTV Profile for
+						Uncompressed High Speed Digital Interfaces</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>.</li>
+				<li id="std-long-cta-861-f">
+					<keyword id="std_cta-861-f">CTA-861-H</keyword> (2020), <cite>A DTV Profile for
+						Uncompressed High Speed Digital Interfaces</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>.</li>
+				<li><keyword>CTA 861-F.3</keyword>, <cite>HDR Static Metadata Extensions</cite>,
+					January, 2014, available from <xref href="https://www.cta.tech/" format="html"
+						scope="external"/>.</li>
+				<!-- 861-G includes 861.2 and 861.3 - Was: The following specification is a minor addendum to CTA-861.3. It does not supercede CTA-861.3, but rather supplements it.-->
+				<li id="std-long-cea-861-g">
+					<keyword id="std_cea-861-g">CTA-861-G</keyword> (2016), <cite>A DTV Profile for
+						Uncompressed High Speed Digital Interfaces</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>. </li>
+				<li id="std-long-cea-861-i">
+					<keyword id="std_cea-861-i">CTA-861-I</keyword>, <cite>A DTV Profile for
+						Uncompressed High Speed Digital Interfaces</cite>, February 2023, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>. </li>
+				<li id="std-long-cea-861-1">
+					<keyword id="std_cea-861-1">CTA-861.1</keyword>, <cite>Audio Format
+						Extensions</cite>, available from <xref href="https://www.cta.tech/"
+						format="html" scope="external"/>.</li>
+				<!-- 861.2 and 861.3 are separate amendments to 861-F, and are included in 861-G - Was: I can't tell if 861.2 is a newer version of 861.1 or not, so I just added 861.2 for now. It has a different title... -->
+				<li id="std-long-cea-861-2"><keyword id="std_cea-861-2">CTA-861.2</keyword>,
+						<cite>Advanced Audio Extensions</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>.</li>
+				<li id="std-long-cta-861-3"><keyword id="std-cta-861-3">CTA-861.3</keyword>,
+						<cite>HDR Static Metadata Extensions</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>. </li>
+				<li id="std-long-cta-861-3a"><keyword id="std-cta-861-3a">CTA-861.3-A</keyword>
+					(2016), <cite>HDR Static Metadata Extensions</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>. </li>
+				<li id="std-long-cta-861-4">
+					<keyword id="std-cta-861-4">CTA-861.4</keyword>, <cite>Updates to Dynamic HDR
+						Metadata Signaling</cite>, available from <xref href="https://www.cta.tech/"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-cea-ceb11-b">
+					<keyword id="std-cea-ceb11-b">CTA-CEB11-C</keyword>, <cite>NTSC/ATSC Loudness
+						Matching</cite>, available from <xref href="https://aes2.org" format="html"
+						scope="external"/>. </li>
+				<li id="std-long-cta-ceb32.4">
+					<keyword id="std-cta-ceb32.4">CTA-CEB32.4</keyword> (2017), <cite>Recommended
+						Practice for ATSC 3.0 Television Sets, Video</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>
+				</li>
+				<li id="std-long-cta-ceb32.5">
+					<keyword id="std-cta-ceb32.5">CTA-CEB32.5</keyword> (2017), <cite>Recommended
+						Practice for ATSC 3.0 Television Sets, Audio</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>. </li>
+				<li id="std-long-cta-2034-a">
+					<keyword id="std_cta-2034-a">ANSI/CTA-2034-A</keyword>, <cite>Standard Method of
+						Measurement for In-Home Loudspeakers</cite>, available from <xref
+						href="https://www.cta.tech/" format="html" scope="external"/>.</li>
+				<!-- ######### DASH ######### -->
+				<li id="std-long-dash-iop-1-1">
+					<keyword id="std_dash-iop-1-1">DASH-IF IOP for ATSC 3.0</keyword>,
+						<cite>Guidelines for Implementation: DASH-IF Interoperability Points for
+						ATSC 3.0</cite> , Version 1.1, available from <xref
+						href="https://dashif.org" format="html" scope="external"/>.</li>
+				<li id="std-long-dash-iop-amend"><keyword>DASH-IF IOP</keyword>, <cite>Audio
+						Amendment to Guidelines for Implementation: DASH-IF Interoperability
+						Points</cite> , Version 4.3, available from <xref href="https://dashif.org"
+						format="html" scope="external"/>.</li>
+				<!-- ######### DVB ######### -->
+				<li id="std-long-dvb-a038">
+					<keyword id="std-dvb-a038">DVB Document A038</keyword> (2021),
+						<cite>Specification for Service Information (SI) in DVB Systems</cite>,
+					available from <xref href="https://dvb.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-dvb-a038_2024">
+					<keyword>DVB Document A038</keyword> (2024), <cite>Specification for Service
+						Information (SI) in DVB Systems</cite>, available from <xref
+						href="https://dvb.org" format="html" scope="external"/>.</li>
+				<li id="std-long-dvb-a157">
+					<keyword id="std-dvb-a157">DVB Document A157</keyword> (2016), <cite>Digital
+						Video Broadcasting (DVB); Specification for the Use of Video and Audio
+						Coding in Broadcasting Applications Based on the MPEG-2 Transport
+						Stream</cite>, available from <xref href="https://dvb.org" format="html"
+						scope="external"/>.</li>
+				<!-- ######### EBU ######### -->
+				<li id="std-long-ebu-r-128">
+					<keyword id="std_ebu-r-128">EBU R 128</keyword> (2020), <cite>Loudness
+						Normalization and Permitted Maximum Level of Audio Signals</cite>, available
+					from <xref href="https://tech.ebu.ch/home" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-ebu-r-128s2">
+					<keyword id="std_ebu-r-128s2">EBU R 128s2</keyword> (2020), <cite>Loudness in
+						Streaming</cite>, available from <xref href="https://tech.ebu.ch/home"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-ebu-r-103">
+					<keyword id="std-ebu-r-103">EBU R 103</keyword>, version 3.0, May 2020,
+						<cite>Video Signal Tolerance in Digital Television Systems</cite>, available
+					from <xref href="https://tech.ebu.ch/home" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-ebu-tech-3285-s6">
+					<keyword id="std-ebu-tech-3285-s6">EBU Tech 3285 suppl.6</keyword>,
+						<cite>Specification of the Broadcast Wave Format—A Format for Audio Data
+						Files, Supplement 6: Dolby Metadata</cite>, available from <xref
+						href="https://tech.ebu.ch/home" format="html" scope="external"/>.</li>
+				<li id="std-long-ebu-tech-3341">
+					<keyword id="std-ebu-tech-3341">EBU Tech 3341</keyword>, <cite>Loudness
+						Metering: 'EBU Mode' Metering to Supplement EBU R 128 Loudness
+						Normalization</cite>, available from <xref href="https://tech.ebu.ch/home"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-ebu-tech-3344">
+					<keyword id="std-ebu-tech-3344">EBU Tech 3344</keyword>(2016), <cite>Guidelines
+						for distribution and reproduction in accordance with EBU R 128</cite>,
+					available from <xref href="https://tech.ebu.ch/home" format="html"
+						scope="external"/>.</li>
+
+				<!--csher: This version "EBU Tech 3364" is deprecated and we should refer to ITU-R BS.2076.
+							The EBU submitted Tech 3364 to Working Party 6B of the ITU in November 2014. It largely formed the basis
+							for the subsequent work that has resulted in Recommendation ITU-R BS.2076-1. The EBU has decided that
+							Recommendation ITU-R BS.2076 should exclusively be used as of (at least) June 2018 -->
+				<li id="std-long-ebu-tech-3364">
+					<keyword id="std-ebu-tech-3364">EBU Tech 3364</keyword>, <cite>Audio Definition
+						Model Metadata Specification</cite>, available from <xref
+						href="https://tech.ebu.ch/home" format="html" scope="external"/>.</li>
+
+				<!-- ######### ETSI ######### -->
+				<li id="std-long-etsi-3gpp-ts-26234">
+					<keyword id="std_etsi-3gpp-ts-26234">ETSI 3GPP TS 26.234</keyword> Release 12,
+						<cite>Transparent End-to-End Packet-Switched Streaming Service (PSS);
+						Protocols and Codecs</cite>, available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-en-300-468">
+					<keyword id="std_etsi-en-300-468">ETSI EN 300 468</keyword> v1.17.1,
+						<cite>Digital Video Broadcasting (DVB); Specification for Service
+						Information (SI) in DVB Systems</cite>, available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-en-300-468_1_19_1">
+					<keyword>ETSI EN 300 468</keyword> v1.19.1, <cite>Digital Video Broadcasting
+						(DVB); Specification for Service Information (SI) in DVB Systems</cite>,
+					available from <xref href="https://www.etsi.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-etsi-ts-101154">
+					<keyword id="std_etsi-ts-101154">ETSI TS 101 154</keyword> v2.6.1 (2019-09),
+						<cite>Digital Video Broadcasting (DVB); Specification for the Use of Video
+						and Audio Coding in Broadcast and Broadband Applications</cite>, available
+					from <xref href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-102366">
+					<keyword id="std_etsi-ts-102366">ETSI TS 102 366</keyword> v1.4.1 (2017),
+						<cite>Digital Audio Compression (AC-3, Enhanced AC-3) Standard</cite>,
+					available from <xref href="https://www.etsi.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-etsi-ts-102366-dvb">
+					<keyword id="std-etsi-ts-102366-dvb">ETSI TS 102 366</keyword> v1.4.1 (2017),
+						<cite>Digital Audio Compression (AC-3, Enhanced AC-3) Standard</cite>,
+						<cite>HDR Signaling and Carriage of Dynamic Metadata for Colour Volume
+						Transform</cite>; Application #1 for DVB compliant systems, available from
+						<xref href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-102366-E">
+					<keyword id="std_etsi-ts-102366-E">ETSI TS 102 366</keyword> v1.4.1 (2017),
+						<cite>Digital Audio Compression (AC-3, Enhanced AC-3) Standard</cite>, Annex
+					E (normative), available from <xref href="https://www.etsi.org" format="html"
+						scope="external"/>. This documentation describes the <keyword keyref="ddp"/>
+					(E-AC-3) bitstream syntax.</li>
+				<li id="std_etsi-ts-102366-H">
+					<keyword>ETSI TS 102 366</keyword> v1.4.1 (2017), <cite>Digital Audio
+						Compression (AC-3, Enhanced AC-3) Standard</cite>, Annex H (normative),
+					available from <xref href="https://www.etsi.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-etsi-ts-102366-F">
+					<keyword id="std_etsi-ts-102366-F">ETSI TS 102 366</keyword> v1.4.1 (2017),
+						<cite>Digital Audio Compression (AC-3, Enhanced AC-3) Standard</cite>, Annex
+					F, available from <xref href="https://www.etsi.org" format="html"
+						scope="external"/>. This document describes <keyword keyref="ddp"/> and
+					Dolby Digital bitstream encapsulation within the ISO base media file
+					format.</li>
+				<li id="std-long-etsi-ts-102796">
+					<keyword id="std_etsi-ts-102796">ETSI TS 102 796</keyword> v1.6.1, <cite>Hybrid
+						Broadcast Broadband TV</cite>, available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>. </li>
+				<li id="std-long-etsi-ts-102-822">
+					<keyword id="std_etsi-ts-102822">ETSI TS 102 822-3-1</keyword> v1.4.1 (2007-11),
+						<cite>Broadcast and Online Services: Search, Select, and Rightful Use of
+						Content on Personal Storage Systems ("TV-Anytime"), Part 3: Metadata—Subpart
+						1: Metadata Schemas</cite>, available from <xref href="https://www.etsi.org"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-103-190">
+					<keyword id="std_etsi-ts-103-190">ETSI TS 103 190</keyword>Redacted - use
+					td-long-etsi-ts-103-190-1 and td-long-etsi-ts-103-190-2 for AC-4 standards. For
+					some reason, this ID was later assigned to ETSI TS 102 822-3-1. If that's the
+					standard you want use std-long-etsi-ts-102-822 available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-103-190-1">
+					<keyword id="std_etsi-ts-103-190-1">ETSI TS 103 190-1</keyword> v1.3.1,
+						<cite>Digital Audio Compression (AC-4) Standard, Part 1; Channel-Based
+						Coding</cite>, available from <xref href="https://www.etsi.org"
+						format="html" scope="external"/>. This documentation describes the
+					channel-based core codec of the AC-4 bitstream syntax.</li>
+				<li id="std-long-etsi-ts-103-190-1-141">
+					<keyword id="std_etsi-ts-103-190-1-141">ETSI TS 103 190-1</keyword> v1.4.1,
+						<cite>Digital Audio Compression (AC-4) Standard, Part 1; Channel-Based
+						Coding</cite>, available from <xref href="https://www.etsi.org"
+						format="html" scope="external"/>. This documentation describes the
+					channel-based core codec of the AC-4 bitstream syntax.</li>
+				<li id="std-long-etsi-ts-103-190-2">
+					<keyword id="std_etsi-ts-103-190-2">ETSI TS 103 190-2</keyword> v1.2.1,
+						<cite>Digital Audio Compression (AC-4) Standard, Part 2; Immersive and
+						Personalized Audio</cite>, available from <xref href="https://www.etsi.org"
+						format="html" scope="external"/>. This documentation extends the AC-4 codec
+					with several new use cases relevant for next-generation audio services.</li>
+				<li id="std-long-etsi-ts-103-190-2-131">
+					<keyword id="std_etsi-ts-103-190-2-131">ETSI TS 103 190-2</keyword> v1.3.1,
+						<cite>Digital Audio Compression (AC-4) Standard, Part 2; Immersive and
+						Personalized Audio</cite>, available from <xref href="https://www.etsi.org"
+						format="html" scope="external"/>. This documentation extends the AC-4 codec
+					with several new use cases relevant for next-generation audio services.</li>
+				<li id="std-long-etsi-ts-103-285">
+					<keyword id="std-etsi-ts-103-285">ETSI TS 103 285</keyword> v1.2.1,
+						<cite>Digital Video Broadcasting (DVB); MPEG-DASH Profile for Transport of
+						ISO BMFF Based DVB Services over IP Based Networks</cite>, available from
+						<xref href="https://www.etsi.org" format="html" scope="external"
+						>https://www.etsi.org</xref>.</li>
+				<li id="std-long-etsi-ts-103-285-131">
+					<keyword id="std-etsi-ts-103-285-131">ETSI TS 103 285</keyword> v1.3.1
+					(2020-02), <cite>Digital Video Broadcasting (DVB); MPEG-DASH Profile for
+						Transport of ISO BMFF Based DVB Services over IP Based Networks</cite>,
+					available from <xref href="https://www.etsi.org" format="html" scope="external"
+						>https://www.etsi.org</xref>.</li>
+				<li id="std-long-etsi-ts-103-420">
+					<keyword id="std-etsi-ts-103-420">ETSI TS 103 420</keyword>, <?oxy_comment_start author="lzadam" timestamp="20190222T151231+0100" comment="I can&apos;t find the document number 103 420 with this title. are you sure the title is still valid?"?>
+					<cite>Object-Based Audio Coding for Enhanced AC-3
+					(E-AC-3)</cite><?oxy_comment_end?><?oxy_comment_start author="csher" timestamp="20200421T141420-0700" comment="What I find on the etsi site for 102 420:
+Backwards-compatible object audio carriage using Enhanced AC-3
+This is just below and is the reference we should be using."?>,<?oxy_comment_end?>
+					available from <xref href="https://www.etsi.org" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-etsi-ts-103-420_2018">
+					<keyword>ETSI TS 103 420</keyword>, v1.2.1 (2018), <cite>Backwards-Compatible
+						Object Audio Carriage Using Enhanced AC-3</cite>, available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-103-448">
+					<keyword>ETSI TS 103 448</keyword>, v1.1.1 (2016-09), <cite>AC-4 Object Audio
+						Renderer for Consumer Use</cite>, available from <xref
+						href="https://www.etsi.org" format="html" scope="external"/>.</li>
+				<li id="std-long-etsi-ts-103-572-111">
+					<keyword id="std-etsi-ts-103-572-111">ETSI TS 103 572</keyword> v1.1.1
+					(2018-03), <cite>HDR Signalling and Carriage of Dynamic Metadata for Colour
+						Volume Transform; Application #1 for DVB Compliant Systems</cite>, available
+					from <xref href="https://www.etsi.org" format="html" scope="external"
+						>https://www.etsi.org</xref>.</li>
+				<li id="std-long-etsi-gs-ccm-001">
+					<keyword id="std-etsi-gs-ccm-001">ETSI GS CCM 001 v1.1.1 (2017-02)</keyword>,
+						<cite>Compound Content Management Specification</cite>, available from <xref
+						href="https://www.etsi.org/standards" format="html" scope="external"/>.</li>
+				<!-- ######### HbbTV ######### -->
+				<li id="std-long-hbbtv-spec">
+					<cite>HbbTV Specification Version 1.5</cite>, available from <xref
+						href="http://www.hbbtv.org" format="html" scope="external"/>.</li>
+				<li id="std-long-av1-spec">
+					<cite id="std-av1-spec">AV1 Specification</cite>, v1.0.0, 2018-06-25 from the
+					Alliance for Open Media, available from <xref
+						href="https://github.com/AOMediaCodec/av1-spec" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-av1-iso-spec">
+					<cite id="std-av1-iso-spec">AV1 Codec ISO Media File Format Binding</cite>,
+					v1.0.0, 7 September 2018, from the Alliance for Open Media, available from <xref
+						href="https://cdn.rawgit.com/AOMediaCodec/av1-isobmff/v1.0.0/index.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-av1-iso-spec-latest">
+					<cite id="std-av1-iso-spec-latest">AV1 Codec ISO Media File Format
+						Binding</cite>, v1.3.0, 3 April 2024, from the Alliance for Open Media,
+					available from <xref
+						href="https://aomediacodec.github.io/av1-isobmff/v1.3.0.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-av1-decoding-spec">
+					<cite id="std-av1-decoding-spec">AV1 Bitstream &amp; Decoding Process
+						Specification</cite>, v1.0.0 with Errata 1, 8 January 2019, available from
+						<xref
+						href="https://github.com/AOMediaCodec/av1-spec/releases/tag/v1.0.0-errata1"
+						format="html" scope="external"
+						>https://github.com/AOMediaCodec/av1-spec/releases/tag/v1.0.0-errata1</xref>
+				</li>
+				<!-- ######### HKU University ########## -->
+				<li id="std-hku-grimm">
+					<cite><keyword id="std_hku-grimm">Recommendation for Loudness Normalization by
+							Music Streaming Services</keyword></cite> v1.2, Eelco Grimm, HKU
+					University of the Arts Utrecht, 6 June 2017, available from <xref
+						href="www.grimmaudio.com" format="html" scope="external"/>.</li>
+				<!-- ######### DisplayPort ########## -->
+				<li id="std-long-dp-1">
+					<keyword id="std-dp-1">DP version 1, revision 4a</keyword>, <cite>VESA
+						DisplayPort Standard, 19 April 2018</cite>, available from <xref
+						href="www.vesa.org" format="html" scope="external"/>.</li>
+				<li id="std-long-dp-usbc">
+					<keyword id="std-dp-usbc">DP on USB-C</keyword>, <cite>VESA DisplayPort Alt Mode
+						on USB Type-C Standard, 5 August 2015</cite>, available from <xref
+						href="www.vesa.org" format="html" scope="external"/>.</li>
+				<li id="std-long-dp-v2"><cite id="std-dp-v2">VESA DisplayPort (DP) Standard</cite>,
+					version 2.0, 26 June 2019, available from <xref href="www.vesa.org"
+						format="html" scope="external"/></li>
+				<li id="std-long-dp-v2-errata"><cite id="std-dp-v2-errata">DisplayPort v2.0 Errata
+						E2</cite>, published 11/25/219, available from <xref href="www.vesa.org"
+						format="html" scope="external"/></li>
+				<!-- ######### HDMI ########## -->
+				<li id="std-long-hdmi-1_4b">
+					<keyword id="std-hdmi-1_4b">HDMI 1.4b</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 1.4b</cite>, available from <xref
+						href="https://www.hdmi.org" format="html" scope="external"/>.</li>
+				<!-- @cwolf: HDMI versions 2.0 through 2.1b are deprecated with the release of HDMI 2.2.
+				             HDMI 1.4b is the final baseline version from the HDMI Founders, and HDMI 2.x
+							 are amendments to HDMI 1.4b by the HDMI Forum.
+				 -->
+				<li id="std-long-hdmi-2_0a">
+					<keyword id="std-hdmi-2_0a">HDMI 2.0a</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.0a</cite>, available from <xref
+						href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-hdmi-2_0b">
+					<keyword id="std-hdmi-2_0b">HDMI 2.0b</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.0b</cite>, available from <xref
+						href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-hdmi-2_1">
+					<keyword id="std-hdmi-2_1">HDMI 2.1</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.1</cite>, available from <xref
+						href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-hdmi-2_1a">
+					<keyword id="std-hdmi-2_1a">HDMI 2.1a</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.1a</cite>, available from <xref
+						href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-amend-a1-hdmi-2_1">
+					<cite>Amendment A1 to HDMI Specification Version 2.1</cite>, 31 May, 2019. </li>
+				<li id="std-long-hdmi-2_1b">
+					<keyword id="std-hdmi-2_1b">HDMI 2.1b</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.1b</cite>, July 20, 2023, available from
+						<xref href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<li id="std-long-hdmi-2_2">
+					<keyword id="std-hdmi-2_2">HDMI 2.2</keyword>, <cite>High-Definition Multimedia Interface
+						Specification Version 2.2</cite>, June 5, 2025, available from <xref
+						href="https://www.hdmi.org/" format="html" scope="external"/>.</li>
+				<!-- ######### ID3 ######### -->
+				<li>ID3v2.4.0.org, <cite>The ID3 Audio File Data Tagging Format</cite>, available
+					from <xref href="http://www.id3.org/Developer_Information" format="html"
+						scope="external"/>.</li>
+				<!-- ######### IEC ######### -->
+				<li id="std-long-iec-60050-151">
+					<keyword id="std-iec-60050-151">IEC 60050-151:2001</keyword>,
+						<cite>International Electrotechnical Vocabulary—Part 151: Electrical and
+						Magnetic Devices</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60263">
+					<keyword id="std-iec-60263">IEC 60263:1982</keyword>, <cite>Scales and Sizes for
+						Plotting Frequency Characteristics and Polar Diagrams</cite>, available from
+						<xref href="https://www.iec.ch/homepage" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iec-60268-1">
+					<keyword id="std-iec-60268-1">IEC 60268-1:1985</keyword>, <cite>Sound System
+						Equipment—Part 1: General</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-2">
+					<keyword id="std-iec-60268-2">IEC 60268-2:1987</keyword>, <cite>Sound System
+						Equipment—Part 2: Explanation of General Terms and Calculation
+						Methods</cite>, available from <xref href="https://www.iec.ch/homepage"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-3">
+					<keyword id="std-iec-60268-3">IEC 60268-3:2013</keyword>, <cite>Sound System
+						Equipment—Part 3: Amplifiers</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-5">
+					<keyword id="std-iec-60268-5">IEC 60268-5:2003</keyword>, <cite>Sound System
+						Equipment—Part 5: Loudspeakers</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-11">
+					<keyword id="std-iec-60268-11">IEC 60268-11:1987</keyword>, <cite>Sound System
+						Equipment—Part 11: Application of Connectors for the Interconnection of
+						Sound System Components</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-12">
+					<keyword id="std-iec-60268-12">IEC 60268-12:1987</keyword>, <cite>Sound System
+						Equipment—Part 12: Application of Connectors for Broadcast and Similar
+						Use</cite>, available from <xref href="https://www.iec.ch/homepage"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60268-14">
+					<keyword id="std-iec-60268-14">IEC 60268-14:1980</keyword>,
+						<cite><?oxy_comment_start author="raw" timestamp="20180308T192353-0800" comment="marked as &quot;withdrawn&quot; on the IEC webstore"?>Sound
+						System Equipment—Part 14: Circular and Elliptical Loudspeakers; Outer Frame
+						Diameters and Mounting Dimensions<?oxy_comment_end?>
+					</cite>, available from <xref href="https://www.iec.ch/homepage" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iec-60958-1">
+					<keyword id="std-iec-60958-1">IEC 60958-1:2008</keyword>, <cite>Digital Audio
+						Interface—Part 1: General</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60958-3">
+					<keyword id="std-iec-60958-3">IEC 60958-3:2006</keyword>, <cite>Digital Audio
+						Interface—Part 3: Consumer Applications</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60958-3-AMD1">
+					<keyword>IEC 60958-3:2006/AMD1:2009</keyword>, <cite>Digital Audio
+						Interface—Part 3: Consumer Applications</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-60958-4">
+					<keyword id="std-iec-60958-4">IEC 60958-4:2016</keyword>, <cite>Digital Audio
+						Interface—Part 4-1: Professional Applications—Audio Content</cite>,
+					available from <xref href="https://www.iec.ch/homepage" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iec-61260-1">
+					<keyword id="std-iec-61260-1">IEC 61260-1:2014</keyword>,
+						<cite>Electroacoustics—Octave-Band and Fractional-Octave-Band Filters—Part
+						1: Specifications</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61260-2">
+					<keyword id="std-iec-61260-2">IEC 61260-2:2016</keyword>,
+						<cite>Electroacoustics—Octave-Band and Fractional-Octave-Band Filters—Part
+						2: Pattern-Evaluation Tests</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61260-3">
+					<keyword id="std-iec-61260-3">IEC 61260-3:2016</keyword>,
+						<cite>Electroacoustics—Octave-Band and Fractional-Octave-Band Filters—Part
+						3: Periodic861 Tests</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61606-1">
+					<keyword id="std-iec-61606-1">IEC 61606-1:2009</keyword>, <cite>Audio and
+						Audiovisual Equipment—Digital Audio Parts—Basic Measurement Methods of Audio
+						Characteristics—Part 1: General</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61606-2">
+					<keyword id="std-iec-61606-2">IEC 61606-2:2009</keyword>, <cite>Audio and
+						Audiovisual Equipment—Digital Audio Parts—Basic Measurement Methods of Audio
+						Characteristics</cite>
+					<cite>—Part 2: Consumer Use</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61672-1">
+					<keyword id="std-iec-61672-1">IEC 61672-1:2013</keyword>,
+						<cite>Electroacoustics—Sound Level Meters—Part 1: Specifications</cite>,
+					available from <xref href="https://www.iec.ch/homepage" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iec-61672-2">
+					<keyword id="std-iec-61672-2">IEC 61672-2:2013</keyword>,
+						<cite>Electroacoustics—Sound Level Meters—Part 2: Pattern Evaluation
+						Tests</cite>, available from <xref href="https://www.iec.ch/homepage"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-1">
+					<keyword id="std-iec-61937-1">IEC&#160;61937-1:2007</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 1: General</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-1_csv"><!--A special entry for the consolidated version (CSV) of the spec with all of the amendments-->
+					<keyword>IEC&#160;61937-1:2007+AMD1:2011 CSV</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 1: General</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-2">
+					<keyword id="std-iec-61937-2">IEC&#160;61937-2:2007</keyword>, <cite>Digital
+						Audio Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 2: Burst Info</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-2_csv"><!--A special entry for the consolidated version (CSV) of the spec with all the amendments-->
+					<keyword>IEC&#160;61937-2:2007+AMD1:2011+AMD2:2018 CSV</keyword>, <cite>Digital
+						Audio Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 2: Burst Info</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-3">
+					<keyword id="std-iec-61937-3">IEC 61937-3:2017</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 3: Nonlinear PCM Bitstreams According to the AC-3 and Enhanced
+						AC-3 Formats</cite>, available from <xref href="https://www.iec.ch/homepage"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-6">
+					<keyword id="std-iec-61937-6">IEC&#160;61937-6</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 6: Nonlinear PCM Bitstreams According to the MPEG-2 AAC and
+						MPEG-4 AAC Audio Formats</cite>, available from <xref
+						href="https://www.iec.ch/homepage" format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-9">
+					<keyword id="std-iec-61937-9">IEC 61937-9:2017</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 9: Nonlinear PCM Bitstreams According to the MAT Format</cite>,
+					available from <xref href="https://www.iec.ch/homepage" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iec-61937-9:2017">
+					<keyword id="std-iec-61937-9:2017">IEC&#160;61937-9:2017</keyword>,
+						<cite>Digital Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams
+						Applying IEC 60958—Part 9: Nonlinear PCM Bitstreams According to the MAT
+						Format</cite>, available from <xref href="https://www.iec.ch/homepage"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iec-61937-11">
+					<keyword id="std-iec-61937-11">IEC&#160;61937-11</keyword>, <cite>Digital
+						Audio—Interface for Nonlinear PCM Encoded Audio Bitstreams Applying IEC
+						60958—Part 11: MPEG-4 AAC and Its Extensions in LATM/LOAS</cite>, available
+					from <xref href="https://www.iec.ch/homepage" format="html" scope="external"
+					/>.</li>
+				<!-- ######### IEEE ######### -->
+				<li id="std-long-ieee-754-2008">
+					<keyword id="std-ieee-754-2008">IEEE 754-2008</keyword>, <cite>Standard for
+						Floating-Point Arithmetic</cite>, available from <xref
+						href="http://www.ieee.org" format="html" scope="external"/>.</li>
+				<li id="std-long-ieee-1329-2010">
+					<keyword id="std_ieee-1329-2010">IEEE 1329-2010</keyword>, <cite>Standard Method
+						for Measuring Transmission Performance of Speakerphones</cite>, available
+					from <xref href="http://www.ieee.org" format="html" scope="external"/>.</li>
+				<!-- ######### IETF ######### -->
+				<li id="std-long-ietf-bcp47">
+					<keyword id="std_ietf-bcp47">IETF BCP 47</keyword>:2011, <cite>Tags for
+						Identifying Languages</cite>, available at <xref
+						href="https://www.rfc-editor.org/info/bcp47" format="html" scope="external"
+					/>.</li>
+				<!-- ######### ISO ######### -->
+				<li id="std-long-iso-639-2">
+					<keyword id="std_iso-639-2">ISO 639-2</keyword>:1998, <cite>Codes for the
+						Representation of Names of Languages, Part 2: Alpha-3 Code</cite>, as
+					maintained by the ISO 639/Joint Advisory Committee, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-8859-1">
+					<keyword>ISO/IEC 8859-1</keyword>:1998, <cite>Information Technology—8-Bit
+						Single-Byte Coded Graphic Character Sets, Part 1: Latin Alphabet no.
+						1</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long_iso-iec-9899">
+					<keyword id="std_iso-iec-9899">ISO/IEC 9899:2011</keyword>, <cite>Programming
+						Languages—C</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long_iso-iec-9899-1999">
+					<keyword id="std_iso-iec-9899-1999">ISO/IEC 9899:1999</keyword>,
+						<cite>Programming Languages—C</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-9899-1990">
+					<keyword id="std_iso-iec-9899-1990">ISO/IEC 9899:1990</keyword>,
+						<cite>Programming Languages—C</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-11664-2-2007">
+					<keyword id="std-iso-11664-2-2007">ISO 11664-2:2007</keyword>, <cite>Colorimetry
+						— Part 2: CIE Standard Illuminants</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-13818-1">
+					<keyword id="std_iso-iec-13818-1">ISO/IEC 13818-1</keyword>:2019,
+						<cite>Information Technology—Generic Coding of Moving Pictures and
+						Associated Audio Information: Systems</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-13818-7-2003">
+					<keyword id="std-iso-iec-13818-7-2003">ISO/IEC 13818‐7</keyword>:2003,
+						<cite>Information Technology—Generic Coding of Moving Pictures and
+						Associated Audio Information, Part 7: Advanced Audio Coding (AAC)</cite>
+					<xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-13818-7">
+					<keyword id="std_iso-iec-13818-7-2006">ISO/IEC 13818‐7</keyword>:2006,
+						<cite>Information Technology—Generic Coding of Moving Pictures and
+						Associated Audio Information, Part 7: Advanced Audio Coding (AAC)</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-13818-201x">
+					<keyword id="std-iso-iec-13818-201x">ISO/IEC 13818-1</keyword>:201X/PDAM 3,
+						<cite>Information Technology—Generic Coding of Moving Pictures and
+						Associated Audio Information: Systems Amendment 3</cite>, available from
+						<xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-14496-3">
+					<keyword id="We">ISO/IEC 14496-3</keyword>:2019, <cite>Information
+						Technology—Coding of Audio-Visual Objects, Part 3: Audio</cite>, available
+					from <xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>. </li>
+				<li id="std-long-iso-iec-14496-3-2019">
+					<keyword>ISO/IEC 14496-3</keyword>:2019, <cite>Information Technology—Coding of
+						Audio-Visual Objects, Part 3: Audio</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>
+				</li>
+				<li id="std-long-iso-iec-14496-10">
+					<keyword id="std-iso-iec-14496-10">ISO/IEC
+					14496-10</keyword>:<?oxy_comment_start author="jdeng" timestamp="20210720T095221+0800" comment="The latest version is 2020. Should this be updated?"?>20<?oxy_comment_end?>20,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 10:
+						Audio</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-14496-10-2014">
+					<keyword id="std-iso-iec-14496-10-2014">ISO/IEC 14496-10</keyword>:2014,
+						<cite>Information Technology—Coding of Audio-Visual objects, Part 10:
+						Advanced Video Coding</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-14496-12">
+					<keyword id="std_iso-iec-14496-12-2012">ISO/IEC
+					14496-12</keyword>:<?oxy_comment_start author="jdeng" timestamp="20210720T095919+0800" comment="Should this be updated to the latest, 2020?"?>2015<?oxy_comment_end?>,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 12: ISO
+						Base Media File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>. This
+					documentation is Part 12 of the MPEG-4 specification and describes storage of
+					content in a media file.</li>
+				<li id="std-long-iso-iec-14496-12_2020">
+					<keyword>ISO/IEC 14496-12</keyword>:2020, <cite>Information Technology—Coding of
+						Audio-Visual Objects, Part 12: ISO Base Media File Format</cite>, available
+					from <xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>. This documentation is Part 12 of the MPEG-4 specification and describes
+					storage of content in a media file.</li>
+				<li id="std-long-iso-iec-14496-12-2022">
+					<keyword id="std_iso-iec-14496-12-2022">ISO/IEC 14496-12</keyword>:2022,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 12: ISO
+						Base Media File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>. This
+					documentation is Part 12 of the MPEG-4 specification and describes storage of
+					content in a media file.</li>
+				<li id="std-long-iso-iec-14496-12-2025">
+					<keyword id="std_iso-iec-14496-12-2025">ISO/IEC 14496-12</keyword>:2025,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 12: ISO
+						Base Media File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>. This
+					documentation is Part 12 of the MPEG-4 specification and describes storage of
+					content in a media file.</li>
+				<li id="std-long-iso-iec-14496-14">
+					<keyword id="std_iso-iec-14496-14-2003">ISO/IEC 14496-14</keyword>:2003,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 14: MP4
+						File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>. This
+					documentation is Part 14 of the MPEG-4 specification. It is based on Part 12 and
+					describes the MPEG-4 container file format.</li>
+				<li id="std-long-iso-iec-14496-14-2020">
+					<keyword id="std_iso-iec-14496-14-2020">ISO/IEC 14496-14</keyword>:2020,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 14: MP4
+						File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>. This
+					documentation is Part 14 of the MPEG-4 specification. It is based on Part 12 and
+					describes the MPEG-4 container file format.</li>
+				<li id="std-long-iso-iec-14496-15">
+					<keyword id="std-iso-iec-14496-15">ISO/IEC 14496-15</keyword>:2017,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 15:
+						Carriage of Network Abstraction Layer (NAL) Unit Structured Video in ISO
+						Base Media File Format</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>
+				</li>
+				<li id="std-long-iso-iec-14496-15-amend">
+					<keyword id="std-iso-iec-14496-15-amend">ISO/IEC 14496-15</keyword>:2017,
+						<cite>Amendment 2</cite>, 2019-01, <cite>Information Technology—Coding of
+						Audio-Visual Objects, Part 15: Carriage of Network Abstraction Layer (NAL)
+						Unit Structured Video in ISO Base Media File Format</cite>, available from
+						<xref href="https://www.iso.org/home.html" format="html" scope="external"/>
+				</li>
+				<li id="std-long-iso-iec-14496-34-2025">
+					<keyword id="std-iso-iec-14496-34-2025">ISO/IEC 14496-34</keyword>:2025,
+						<cite>Information Technology—Coding of Audio-Visual Objects, Part 34:
+						Syntactic description language</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23000-19-2020"><keyword id="std-iso-iec-23000-19-2020"
+						>ISO/IEC 23000-19</keyword>:2020, <cite>Information Technology-Coding of
+						Audio-Visual Objects, Part 19: Common media application format (CMAF) for
+						segmented media</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23001-7-2011"
+						><?oxy_comment_start author="jdeng" timestamp="20210720T100017+0800" comment="Should the date be removed from the id?"?><?oxy_comment_end?><keyword
+						id="std-iso-iec-23001-7-2011">ISO/IEC 23001-7</keyword>:2016,
+						<cite>Information Technology—MPEG systems technologies, part 7: Common
+						encryption in ISO base media file format files</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23001-7-2023"><keyword id="std-iso-iec-23001-7-2023"
+						>ISO/IEC 23001-7</keyword>:2023, <cite>Information Technology—MPEG systems
+						technologies, part 7: Common encryption in ISO base media file format
+						files</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23003-3-2012"
+						><?oxy_comment_start author="jdeng" timestamp="20210720T100411+0800" comment="Should there be a date-free entry of 23003-3? The latest version is 2020"?><?oxy_comment_end?><keyword
+						id="std-iso-iec-23003-3-2012">ISO/IEC 23003-3</keyword>:2012,
+						<cite>Information Technology—MPEG audio technologies, part 3: Unified speech
+						and audio coding</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23003-3-2020"
+						><?oxy_comment_start author="jdeng" timestamp="20210720T100411+0800" comment="Should there be a date-free entry of 23003-3? The latest version is 2020"?><?oxy_comment_end?><keyword>ISO/IEC
+						23003-3</keyword>:2020, <cite>Information Technology—MPEG audio
+						technologies, Part 3: Unified speech and audio coding</cite>, available from
+						<xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-23003-4-2020">
+					<keyword id="std_iso-iec-23003-4-2020">ISO/IEC 23003-4</keyword>:2020,
+						<cite>Information Technology—MPEG audio technologies — Part 4: Dynamic range
+						control</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23003-4-2020_amd2">
+					<keyword id="std_iso-iec-23003-4-2020_amd2">ISO/IEC 23003-4:2020/Amd
+					2</keyword>:2023, <cite>Information Technology—MPEG audio technologies — Part 4:
+						Dynamic range control — AMENDMENT 2: Loudness leveling</cite>, available
+					from <xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-23008-2">
+					<keyword id="std_iso-iec-23008-2">ISO/IEC 23008-2</keyword>:2017,
+						<cite>Information Technology—High Efficiency Coding and Media Delivery in
+						Heterogeneous Environments, Part 2: High Efficiency Video Coding</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-23008-3">
+					<keyword id="std_iso-iec-23008-3">ISO/IEC 23008-3</keyword>:2022,
+						<cite>Information Technology—High Efficiency Coding and Media Delivery in
+						Heterogeneous Environments, Part 3: 3D audio</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+
+				<li id="std-long-iso-iec-23008-5">
+					<keyword id="std_iso-iec-23008-5">ISO/IEC 23008-5</keyword>:2015,
+						<cite>Information Technology—Coding and Media Delivery in Heterogeneous
+						Environments, Part 5: Reference Software for High Efficiency Video
+						Coding</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>
+				</li>
+				<li id="std-long-iso-iec-23009-1">
+					<keyword id="std_iso-iec-23009-1-2012">ISO/IEC
+					23009-1</keyword>:<?oxy_comment_start author="jdeng" timestamp="20210720T100123+0800" comment="Should this be updated to the latest, 2019?"?>2014<?oxy_comment_end?>,
+						<cite>Information Technology—Dynamic Adaptive Streaming over HTTP
+						(DASH)—Part 1: Media Presentation Description and Segment Formats</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-23009-1_2019">
+					<keyword>ISO/IEC 23009-1</keyword>:2019, <cite>Information Technology—Dynamic
+						Adaptive Streaming over HTTP (DASH)—Part 1: Media Presentation Description
+						and Segment Formats</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-iec-23009-1-2022">
+					<keyword id="std_iso-iec-23009-1-2022">ISO/IEC 23009-1</keyword>:2022,
+						<cite>Information Technology—Dynamic Adaptive Streaming over HTTP
+						(DASH)—Part 1: Media Presentation Description and Segment Formats</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-23009-1-2025">
+					<keyword id="std_iso-iec-23009-1-2025">ISO/IEC 23009-1</keyword>:2025,
+						<cite>Information Technology—Dynamic Adaptive Streaming over HTTP
+						(DASH)—Part 1: Media Presentation Description and Segment Formats</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-23009-2">
+					<keyword id="std_iso-iec-23009-2-2014">ISO/IEC 23009-2</keyword>:2014,
+						<cite>Information Technology—Dynamic Adaptive Streaming over HTTP
+						(DASH)—Part 1: Media Presentation Description and Segment Formats</cite>,
+					available from <xref href="https://www.iso.org/home.html" format="html"
+						scope="external"/>.</li>
+				<li id="std-long-iso-iec-23091-1-2018"><keyword id="std_iso-iec-23091-1-2018"
+						>ISO/IEC 23091-3</keyword>:2018, <cite>Information
+						Technology—Coding-independent code points—Part 1: Systems</cite>, available
+					from <xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-23091-2-2025"><keyword id="std_iso-iec-23091-2-2025"
+						>ISO/IEC 23091-2</keyword>:2025, <cite>Information
+						Technology—Coding-independent code points—Part 2: Video</cite>, available
+					from <xref href="https://www.iso.org/home.html" format="html" scope="external"
+					/>.</li>
+				<li id="std-long-iso-iec-23091-3"><keyword id="std_iso-iec-23091-3-2018">ISO/IEC
+						23091-3</keyword>:2018, <cite>Information Technology—Coding-independent code
+						points—Part 3: Audio</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-3741">
+					<keyword id="std_iso-3741">ISO 3741</keyword>:2010,
+						<cite>Acoustics—Determination of Sound Power Levels and Sound Energy Levels
+						of Noise Sources Using Sound Pressure—Precision Methods for Reverberation
+						Test Rooms</cite>, available from <xref href="https://www.iso.org/home.html"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-iso-3744">
+					<keyword id="std_iso-3744">ISO 3744</keyword>:2010,
+						<cite>Acoustics—Determination of Sound Power Levels and Sound Energy Levels
+						of Noise Sources Using Sound Pressure—Engineering Methods for an Essentially
+						Free Field over a Reflecting Plane</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<li id="std-long-iso-3745">
+					<keyword id="std_iso-3745">ISO 3745</keyword>:2012,
+						<cite>Acoustics—Determination of Sound Power Levels and Sound Energy Levels
+						of Noise Sources Using Sound Pressure—Precision Methods for Anechoic Rooms
+						and Hemi-Anechoic Rooms</cite>, available from <xref
+						href="https://www.iso.org/home.html" format="html" scope="external"/>.</li>
+				<!-- ######### ITU ######### -->
+				<li id="std-long-itu-r-bs-468">
+					<keyword id="std_itu-r-bs-468">ITU-R BS.468</keyword>, <cite>Measurement of
+						Audio-Frequency Noise Voltage Level in Sound Broadcasting</cite>, available
+					from <xref href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt-601">
+					<keyword id="std-itu-r-bt-601">ITU-R BT.601</keyword>, <cite>Studio Encoding
+						Parameters of Digital Television for Standard 4:3 and Wide Screen 16:9
+						Aspect Ratios</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>
+				</li>
+				<li id="std-long-itu-r-bt-709">
+					<keyword id="std-itu-r-bt-709">ITU-R BT.709</keyword>, <cite>Parameter Values
+						for the HDTV Standards for Production and International Program
+						Exchange</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>
+				</li>
+				<li id="std-long-itu-t-x677">
+					<keyword id="std-itu-t-x677">ITU-T X.677 (09-2004)</keyword>, <cite>Information
+						Technology—Open Systems Interconnection—Procedures for the Operation of OSI
+						Registration Authorities: Generation and Registration of Universally Unique
+						Identifiers (UUIDs) and Their Use as ASN.1 Object Identifier
+						Components</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-doc-6b344e">
+					<keyword id="std_itu-r-doc-6b344e">ITU-R Documentation 6B/344-E</keyword>,
+						<cite>Draft Recommendation, Authored by People at the BBC, Proposing Usage
+						Guidelines for ADM</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs-2094">
+					<keyword id="std_itu-r-bs-2094">ITU-R Recommendation BS.2094-0</keyword>,
+						<cite>Published Recommendation Establishing a Set of Standard Definitions
+						for ADM</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs-2094-1">
+					<keyword id="std_itu-r-bs-2094-1">ITU-R Recommendation BS.2094-1</keyword>,
+						<cite>Common definitions for the audio definition model</cite>, available
+					from <xref href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs-2094-2">
+					<keyword>ITU-R Recommendation BS.2094-2</keyword>, <cite>Common definitions for
+						the audio definition model</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt1886">
+					<keyword id="std_itu-r-bt1886">ITU-R Recommendation BT.1886</keyword>,
+						<cite>Reference Electro-Optical Transfer Function for Flat-Panel Displays
+						Used in HDTV Studio Production</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt2020">
+					<keyword id="std_itu-r-bt2020">ITU-R Recommendation BT.2020</keyword>,
+						<cite>Parameter Values for Ultra-High Definition Television Systems for
+						Production and International Program Exchange</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>. </li>
+				<li id="std-long-itu-r-bt2020-2"><keyword>ITU-R Recommendation BT.2020-2</keyword>,
+						<cite>Parameter Values for Ultra-High Definition Television Systems for
+						Production and International Program Exchange</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li>
+					<keyword id="std-abbr-bt2020">ITU-R
+						BT.<?oxy_comment_start author="csher" timestamp="20200421T143736-0700" comment="why use a different abbreviation for the same thing?"?>2020<?oxy_comment_end?></keyword><!--###this abbreviation is used by Dolby Vision specifications. contact tony.wan before editing this.###-->
+				</li>
+				<li id="std-long-itu-r-bt2076"><keyword id="std-itu-r-bt2076">Recommendation ITU-R
+						BS.2076</keyword>, <cite>Audio Definition Model</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt2076-3"><keyword>Recommendation ITU-R BS.2076-3</keyword>,
+						<cite>Audio definition model</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs2125-1">
+					<keyword>ITU-R Recommendation BS.2125-1</keyword>, <cite>A serial representation
+						of the Audio Definition Model</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs2168-0">
+					<keyword id="std_itu-r-bs2168-0">ITU-R Recommendation BS.2168-0</keyword>,
+						<cite>Audio definition model and serial representation of audio definition
+						model profile for advanced sound systems emission</cite>, available from
+						<xref href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt2100">
+					<keyword id="std_itu-r-bt2100">ITU-R Recommendation BT.2100-2</keyword>,
+						<cite>Image Parameter Values for High Dynamic Range Television for Use in
+						Production and International
+						<?oxy_comment_start author="csher" timestamp="20200421T144725-0700" comment="programme-? (That&apos;s what I see when I look at the doc)"?>Program<?oxy_comment_end?>
+						Exchange</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bt2390">
+					<keyword id="std_itu-r-bt2390">Report ITU-R BT.2390</keyword>, <cite>High
+						Dynamic Range Television for Production and International Program
+						Exchange</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>.</li>
+				<li id="std-long-itu-r-bs-1770">
+					<keyword id="std_itu-r-bs-1770">ITU-R BS.1770-4</keyword>, <cite>Algorithms to
+						Measure Audio Program Loudness and True Peak Audio Level</cite>, available
+					from <xref href="https://www.itu.int" format="html" scope="external"/>.</li>
+				<li id="std-long-itu-t-h.264">
+					<keyword id="std-itu-t-h.264">ITU-T H.264</keyword>, <cite> Advanced Video
+						Coding for Generic Audiovisual Services</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>
+				</li>
+				<li id="std-long-itu-t-h.265">
+					<keyword id="std-itu-t-h.265">ITU-T H.265</keyword>, <cite>Infrastructure of
+						Audiovisual Services—Coding of Moving Video</cite>, available from <xref
+						href="https://www.itu.int" format="html" scope="external"/>
+				</li>
+				<li id="std-long-itu-t-h.273">
+					<keyword id="std-itu-t-h.273">ITU-T H.273</keyword>, <cite>Coding-independent
+						code points for video signal type identification</cite>, available from
+						<xref href="https://www.itu.int" format="html" scope="external"/>
+				</li>
+				<li id="std-long-itu-r-bs.775-3">
+					<keyword id="std-itu-r-bs.775-3">ITU-R BS.775-3</keyword>, <cite>Multichannel
+						Stereophonic Sound System with and without Accompanying Picture</cite>,
+					available from <xref href="https://www.itu.int" format="html" scope="external"
+					/>. </li>
+				<li id="std-long-itu-t-sh">
+					<keyword id="std-itu-t-sh">ITU-T, Series H, Supplement 18</keyword>, Oct 2017,
+						<cite>Signaling, Backward Compatibility and Display Adaptation for HDR/WCG
+						Video Coding</cite>, available from <xref href="https://www.itu.int"
+						format="html" scope="external"/>. </li>
+				<!-- ######### Live Streaming ######### -->
+				<li id="doc-long-hls-pantos">
+					<cite id="doc_long-hls-pantos">HTTP Live Streaming 2nd Edition </cite>,
+					available from <xref href="https://datatracker.ietf.org" format="html"
+						scope="external"/>. (Search for "HTTP Live Streaming".)</li>
+				<li id="doc-long-hls-pantos-14">
+					<cite id="doc_long-hls-pantos-14">HTTP Live
+						Streaming—draft-pantos-http-live-streaming-14</cite>, available from <xref
+						href="https://datatracker.ietf.org" format="html" scope="external"/>.
+					(Search for "http-live-streaming".)</li>
+				<li id="doc-long-hls-2nd"><cite>HTTP Live Streaming 2nd Edition</cite>, available
+					from <xref href="https://datatracker.ietf.org" format="html" scope="external"/>.
+					(Search for "http live streaming 2nd".)</li>
+				<li id="std-long-rfc-6381">
+					<keyword id="std_rfc-6381">RFC 6381</keyword>, <cite>The 'Codecs' and 'Profiles'
+						Parameters for "Bucket" Media Types</cite>, August 2011, available from
+						<xref href="http://tools.ietf.org/html" format="html" scope="external"
+					/>.</li>
+				<!-- ######### MS ######### -->
+				<li id="doc-long-ms-asf">
+					<cite id="doc_ms-asf"> Microsoft Advanced Systems Format Specification</cite>,
+					available from <xref href="https://www.microsoft.com" format="html"
+						scope="external"/>.</li>
+				<li id="doc-long-ms-piff">
+					<cite id="doc_ms-piff">Portable Encoding of Audio-Video Objects: The Protected
+						Interoperable File Format (PIFF)</cite>, available from <xref
+						href="https://go.microsoft.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-ms-server-manifest">
+					<cite id="doc_ms-server-manifest">IIS Smooth Streaming Live Server Manifest
+						Format</cite>, available from <xref href="http://msdn.microsoft.com"
+						format="html" scope="external"/>.</li>
+				<li id="doc-long-ms-client-manifest">
+					<cite id="doc_ms-client-manifest">IIS Smooth Streaming Client Manifest
+						Format</cite>, available from <xref href="http://msdn.microsoft.com"
+						format="html" scope="external"/>.</li>
+				<!-- ########NorDig######-->
+				<li id="std_long_nordig_receiver_reqs_2018"><keyword
+						id="std_nordig_receiver_reqs_2018">NorDig Unified
+						Requirements:2019</keyword>, <cite id="doc_nordig_receiver_reqs_2018">NorDig
+						Unified Requirements for Integrated Receiver Decoders for use in cable,
+						satellite, terrestrial and managed IPTV based networks v.3.1.1
+					(2019)</cite>, available from <xref href="https://nordig.org/" format="html"
+						scope="external"/>.</li>
+				<li id="std_long_nordig_rules_op_2022"><keyword id="std_nordig_rules_op_2022">NorDig
+						Rules of Operation</keyword>:2022, <cite>NorDig Rules of Operation for
+						NorDig Unified Receiver Networks Version 3.2</cite>, available from <xref
+						href="https://nordig.org/" format="html" scope="external"/>.</li>
+				<!-- ######### IETF ######### -->
+				<li id="std_long_SCTE_215_1_1-2020">SCTE 215-1-1 2020, <cite>HEVC Video Constraints
+						for Cable Television, Part 1-1 HDR10 Coding</cite>.</li>
+				<li id="std_long_SCTE_215_1_1-2024">SCTE 215-1-1 2024, <cite>HEVC Video Constraints
+						for Cable Television, Part 1-1 HDR10 Coding</cite>.</li>
+				<li id="std_long_SCTE_214_1"><keyword id="std_SCTE_214_1">SCTE 214-1</keyword>:
+					2022, <cite>MPEG DASH for IP-Based Cable Services Part 1: MPD Constraints and
+						Extensions</cite>, available from <xref href="https://www.scte.org/"
+						format="html" scope="external"/>.</li>
+				<!-- ######### SMPTE ######### -->
+				<li id="std_long_smpte_rdd_6-2008">
+					<keyword id="std_smpte-st-rdd-6-2008">SMPTE RDD 6</keyword>:2008,
+						<cite>Television—Description and Guide to the Use of the Dolby E Audio
+						Metadata Serial Bitstream</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_rdd_19">
+					<keyword id="std_smpte-st-rdd-19">SMPTE RDD 19</keyword>:2011, <cite>Guidelines
+						on the Use of Dolby E with Video Signals at Frame Rates Greater than 30
+						Hz</cite>, available from <xref href="http://www.smpte.org" format="html"
+						scope="external"/>.</li>
+				<li id="std_long_smpte_rp_168">
+					<keyword id="std_smpte-rp-168">SMPTE RP 168</keyword>:2009, <cite>Definition of
+						Vertical Interval Switching Point for Synchronous Video Switching</cite>,
+					available from <xref href="http://www.smpte.org" format="html" scope="external"
+					/>.</li>
+				<li id="std_long_smpte_rp-431-2-2011">
+					<keyword id="std_smpte_rp-431-2-2011">SMPTE RP-431-2</keyword>:2011,
+						<cite>D-Cinema Quality—Reference Projector and Environment</cite>, available
+					from <xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_st_259">
+					<keyword id="std_smpte-st-259">SMPTE ST 259</keyword>:2008,
+						<cite>Television—SDTV Digital Signal/Data—Serial Digital Interface</cite>,
+					available from <xref href="http://www.smpte.org" format="html" scope="external"
+					/>.</li>
+				<li id="std_long_smpte_299-1">
+					<keyword id="std_smpte-st-299-1-2009">SMPTE ST 299-1</keyword>:2009,
+						<cite>24-Bit Digital Audio Format for SMPTE 292 Bit-Serial Interface</cite>,
+					available from <xref href="http://www.smpte.org" format="html" scope="external"
+					/>.</li>
+				<li id="std_long_smpte_299-2">
+					<keyword id="std_smpte-st-299-2-2010">SMPTE ST 299-2</keyword>:2010,
+						<cite>Extension of the 24-Bit Digital Audio Format to 32 Channels for 3 Gbps
+						Bit-Serial Interfaces</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_302M-2007">
+					<keyword id="std_smpte-st-302M-2007">SMPTE 302M</keyword>:2007, <cite>Mapping of
+						AES3 Data into an MPEG-2 Transport Stream</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std-long-smpte-319m-2000">
+					<keyword id="std-smpte-319m-2000">SMPTE ST 319M</keyword>:2000,
+						<cite>Transporting MPEG-2 Recoding Information Through 4:2:2 Component
+						Digital Interfaces</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>. </li>
+				<li id="std_long_smpte_336M">
+					<keyword id="std_smpte_336M">SMPTE ST 336M</keyword>:2015, <cite>Data Encoding
+						Protocol Using Key-Length-Value </cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_337">
+					<keyword id="std_smpte_337">SMPTE ST 337</keyword>:2008, <cite>Format for
+						Non-PCM Audio and Data in AES3 Digital Audio Interface</cite>, available
+					from <xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_337_2015"><keyword>SMPTE ST 337</keyword>:2015, <cite>Format
+						for Non-PCM Audio and Data in AES3 Digital Audio Interface</cite>, available
+					from <xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_338m">
+					<keyword id="std_smpte_338m">SMPTE ST 338M</keyword>:2000, <cite>Format for
+						Non-PCM Audio and Data in AES3—Data Types</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_339m">
+					<keyword id="std_smpte_339m">SMPTE ST 339M</keyword>:2015, <cite>Format for
+						Non-PCM Audio and Data in AES3—Generic Data Types</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_340">
+					<keyword id="std_smpte_340">SMPTE ST 340</keyword>:2015, <cite>Format for
+						Non-PCM Audio and Data in AES3—ATSC A/52B Digital Audio Compression Standard
+						for AC-3 and Enhanced AC-3 Data Types</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_337_41"><keyword id="std_smpte_377_41">SMPTE ST
+						377-41</keyword>:2021, <cite>MXF Multichannel Audio Controlled
+						Vocabulary</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_378_2004">
+					<keyword id="std_smpte_378_2004">SMPTE ST 378:2004</keyword>, <cite>Material
+						Exchange Format (MXF)—Operational Pattern 1A (Single Item, Single
+						Package)</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_379_2_2010">
+					<keyword id="std_smpte_379_2_2010">SMPTE ST 379-2:2010</keyword>, <cite>Material
+						Exchange Format (MXF)—MXF Constrained Generic Container</cite>, available
+					from <xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_422_2014">
+					<keyword id="std_smpte_422_2014">SMPTE ST 422:2014</keyword>, <cite>Material
+						Exchange Format (MXF)—Mapping JPEG 2000 Codestreams into the MXF Generic
+						Container</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_428_3_2006">
+					<keyword id="std_smpte_428_3_2006">SMPTE ST 428-3:2006</keyword>, <cite>D-Cinema
+						Distribution Master Audio Channel Mapping and Channel Labeling</cite>,
+					available from <xref href="http://www.smpte.org" format="html" scope="external"
+					/>.</li>
+				<li id="std_long_smpte_429_2_2013">
+					<keyword id="std_smpte_429_2_2013">SMPTE ST 429-2:2013</keyword>, <cite>D-Cinema
+						Packaging—DCP Operational Constraints</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_429_18_2019">
+					<keyword id="std_smpte_429_18_2019">SMPTE ST 429-18:2019</keyword>, <cite>D-
+						Cinema Packaging—Immersive Audio Track File</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_429_19_2019">
+					<keyword id="std_smpte_429_19_2019">SMPTE ST 429-19:2019</keyword>,
+						<cite>D-Cinema Packaging—DCP Operational Constraints for Immersive
+						Audio</cite>, available from <xref href="http://www.smpte.org" format="html"
+						scope="external"/>.</li>
+				<li id="std_long_smpte_2020_1_2008">
+					<keyword id="std_smpte_2020_1_2008">SMPTE 2020-1:2008</keyword>, <cite>Format of
+						Audio Metadata and Description of the Asynchronous Serial Bitstream
+						Transport</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2067_2">
+					<keyword id="std_smpte_2067_2">SMPTE ST 2067-2:2016</keyword>,
+						<cite>Interoperable Master Format—Core Constraints</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2067_3">
+					<keyword id="std_smpte_2067_3">SMPTE ST 2067-3:2016</keyword>,
+						<cite>Interoperable Master Format—Composition Playlist</cite>, available
+					from <xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2067_5">
+					<keyword id="std_smpte_2067_5">SMPTE ST 2067-5:2013</keyword>,
+						<cite>Interoperable Master Format—Essence Component</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2067_20_2013">
+					<keyword id="std_smpte_2067_20_2013">SMPTE ST 2067-20:2013</keyword>,
+						<cite>Interoperable Master Format—Application #2</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li>
+					<keyword>SMPTE 2067-21</keyword>:2016, <cite>Interoperable Master
+						Format—Application #2E</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2067_201">
+					<keyword id="std_smpte_2067_201">SMPTE ST 2067-201:2019</keyword>, <cite>IAB
+						Level 0 Plug-in</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2084_2014">
+					<keyword id="std_smpte_2084_2014">SMPTE ST 2084:2014</keyword>, <cite>High
+						Dynamic Range Electro-Optical Transfer Function of Mastering Reference
+						Displays</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2086">
+					<keyword id="std_smpte_2086">SMPTE ST 2086:2018</keyword>, <cite>Mastering
+						Display Color Volume Metadata Supporting High Luminance and Wide Color Gamut
+						Images</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2094">
+					<keyword id="std_smpte_2094">SMPTE ST2094-10:2015</keyword>, <cite>Dynamic
+						Metadata for Color Transforms of HDR and WCG Images</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2094_1">
+					<keyword id="std_smpte_2094_1">SMPTE ST2094-1:2016</keyword>, <cite>Dynamic
+						Metadata for Color Volume Transform—Core Components</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2094_10_1">
+					<keyword id="std_smpte_2094_10_1">SMPTE ST2094-10:2021</keyword>, <cite>Dynamic
+						Metadata for Color Volume Transform—Application #1</cite>, available from
+						<xref href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2098_2">
+					<keyword id="std_smpte_2098_2">SMPTE ST 2098-2:2018</keyword>, <cite>Immersive
+						Audio Bitstream Specification</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2098_3">
+					<keyword>SMPTE ST 2098-2:2019</keyword>, <cite>Immersive Audio Bitstream
+						Specification</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_432_1"><keyword id="std_smpte_432_1">SMPTE EG
+						432-1:2010</keyword>, <cite>Digital Source Processing—Color Processing for
+						D-Cinema</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2101">
+					<keyword id="std_smpte_2101">SMPTE ST 2101:2015</keyword>, <cite>Format for
+						Non-PCM Audio and Data in AES3—AC-4 Data Type</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2110_30"><keyword id="std_smpte_2110_30">SMPTE ST
+						2110-30:2017</keyword>, <cite>Professional Media Over Managed IP Networks:
+						PCM Digital Audio</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2110_31"><keyword id="std_smpte_31">SMPTE ST
+						2110-31:2022</keyword>, <cite>Professional Media over Managed IP Networks:
+						AES3 Transparent Transport</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_2110_41"><keyword id="std_smpte_41">SMPTE ST
+						2110-41:2024</keyword>, <cite>Professional Media Over Managed IP Networks:
+						Fast Metadata Framework</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_272m_2004"><keyword id="std_smpte_272m_2004">SMPTE
+						272M-2004</keyword>, <cite>Formatting AES Audio and Auxiliary Data into
+						Digital Video Ancillary Data Space</cite>, available from <xref
+						href="http://www.smpte.org" format="html" scope="external"/>.</li>
+				<li id="std_long_smpte_291m_2006"><keyword id="std_smpte_291m_2006">SMPTE
+						291M-2006</keyword>, <cite>Ancillary Data Packet and Space
+					Formatting</cite>, available from <xref href="http://www.smpte.org"
+						format="html" scope="external"/>.</li>
+				<!--doc-long-cff version updated and title changed by wespea-->
+				<li id="doc-long-cff">
+					<cite id="doc_cff">Digital Entertainment Content Ecosystem (DECE), Common File
+						Format (CFF) and Media Formats Specification v1.0.7</cite>.</li>
+				<!--doc-long-mdspec added by wespea-->
+				<li id="doc-long-mdspec">
+					<cite id="doc-mdspec">Digital Entertainment Content Ecosystem (DECE), Metadata
+						Specification, Version 1.0.3</cite>.</li>
+				<!-- ######### VESA ######### -->
+				<li id="std_long-eedid">
+					<keyword id="std-eedid">VESA E-EDID standard<!--Rel A, Rev 1--></keyword>,
+						<cite>VESA Enhanced Extended Display Identification Data Standard, Release
+						A, Revision 1, February 9, 2000</cite>, available from <xref
+						href="http://www.vesa.org" format="html" scope="external"/>.</li>
+				<!-- ######### DOLBY DOCS ######### -->
+				<!-- List docs that need to be cited from documents/kits that they are not part of and where the citation will not change even if the topic is reused in a different project. For documents that are part of the kit, use the doc_manual and doc_tp local keys (which will change if the topic is used in a different project)-->
+				<!-- #### Dolby Atmos #### -->
+				<li id="doc-long-atmos-imf-iab_interop">
+					<cite id="doc-atmos-imf-iab_interop">IMF IAB Interoperability Guidelines</cite>
+				</li>
+				<li id="doc-long-atmos-adm">
+					<cite id="doc-atmos-adm">Dolby Atmos Master ADM Profile v1.0</cite>
+				</li>
+				<!-- ######### Dolby AC-4 ######### -->
+				<li id="doc-long-ac4-mpeg-dash-bc">
+					<cite id="doc-ac4-mpeg-dash-bc">Dolby AC-4 in MPEG-DASH for Broadcast Services
+						Specification</cite>
+				</li>
+				<li id="doc-long-ac4-mpeg-dash-ondel">
+					<cite id="doc-ac4-mpeg-dash-ondel">Dolby AC-4 in MPEG-DASH for Online Delivery
+						Specification</cite>
+				</li>
+				<!-- ######### Dolby Intrinsics ######### -->
+				<li id="doc-long-intrins">
+					<cite id="doc_intrinsics">Dolby Intrinsics Implementation Manual</cite>, located
+					in the documentation package of the Dolby Intrinsics Kit.</li>
+				<!-- ######### Dolby Digital Plus ######### -->
+				<li id="doc-long-ondel-playback">
+					<cite id="doc-ondel-playback">Dolby Digital Plus for Online Delivery Playback
+						System Development Manual</cite>, available from Dolby.</li>
+				<li id="doc-long-ddp-mss">
+					<cite id="doc-ddp-mss">Dolby Digital Plus and Microsoft Smooth Streaming</cite>,
+					available from Dolby.</li>
+				<li id="doc-long-ddp-dash">
+					<cite id="doc-ddp-dash">Dolby Digital Plus and MPEG-DASH</cite>, available from
+					Dolby.</li>
+				<li id="doc-long-ddp-hls">
+					<cite id="doc-ddp-hls">Dolby Digital Plus and HTTP Live Streaming</cite>,
+					available from Dolby.</li>
+				<li id="doc-long-intro-ddp">
+					<cite id="doc_intro-ddp">Introduction to Dolby Digital Plus, an Enhancement to
+						the Dolby Digital Coding System</cite>
+						(<filepath>Introduction_to_Dolby_Digital_Plus.pdf</filepath>), located in
+					the documentation package of this kit.</li>
+				<li id="doc-long-ddp-asf">
+					<cite id="doc_ddp-asf">Dolby Digital Plus (Enhanced AC-3) Bitstreams Within the
+						Advanced Systems Format (ASF)</cite>, Issue 3, Dolby Laboratories
+					(2010)</li>
+				<li id="doc-long-ddp-hdmi">
+					<cite id="doc_ddp-hdmi-4">Dolby Digital Plus and HDMI</cite>, Issue 4, Dolby
+					Laboratories (2011), located in the documentation package of this kit.</li>
+				<li id="doc-long-daudio-and-atmos-hdmi">
+					<cite id="doc_daudio-and-atmos-hdmi">Dolby Audio and Dolby Atmos over HDMI
+						<?oxy_comment_start author="csher" timestamp="20171218T135843-0800" comment="specify location in the topic (note or just in text)"?>Specification<?oxy_comment_end?></cite>.</li>
+				<li id="doc-long-daudio-and-atmos-hdmi-2">
+					<cite id="doc_daudio-and-atmos-hdmi-2">Dolby Audio and Dolby Atmos over HDMI
+						Specification</cite>, available from Dolby.</li>
+				<!-- ######### Created for DMC/DAX2/DS1 project ######### -->
+				<!-- csher: why do these items belong here and not in a local key definition?  -->
+				<li id="doc-long-dax2-sdm">
+					<cite id="doc-dax2-sdm">Dolby Audio X2 Android System Development Manual</cite>,
+					available from Dolby.</li>
+				<li id="doc-long-ds1-sdm">
+					<cite id="doc-ds1-sdm">Dolby DS1 Android System Development Manual</cite>,
+					available from Dolby.</li>
+				<li id="doc-long-daptim">
+					<cite id="doc_daptim">Dolby Audio Processing Implementation Manual</cite>,
+					located in the documentation package of the <keyword keyref="dap"/> kit.</li>
+				<li id="doc-long-daptpm">
+					<cite id="doc_daptp">Dolby Audio Processing Implementation Test
+					Procedure</cite>, located in the documentation package of the <keyword
+						keyref="dap"/> kit.</li>
+				<li id="doc-long-dd-audio-coding">
+					<cite id="doc_dd-audio-coding">Dolby Digital: Audio Coding for Digital
+						Television and Storage Applications</cite>
+						(<filepath>Introduction_to_Dolby_Digital.pdf</filepath>), located in the
+					documentation package of this kit.</li>
+				<!--<li id="doc-long-ddp-hdmi"><cite id="doc_ddp-hdmi" class="- topic/cite ">Dolby Digital Plus and HDMI</cite>
+						(<filepath class="+ topic/ph sw-d/filepath ">ddp_i_devdoc_hdmi.pdf</filepath>), located in the documentation package of the
+					Implementation development kit.</li>-->
+				<!--Media file formats-->
+				<li id="doc-long-dlb-media-ffs">
+					<cite id="doc_dlb-media-ffs">Dolby Media File Format Specification</cite>, Issue
+					1.1, Dolby Laboratories (2011) <ph id="doc_dlb_media_ffs_loc"/>
+				</li>
+				<li id="doc-long-ddp-iso-ffs">
+					<cite id="doc_ddp-iso-ffs-1">
+						<keyword keyref="ddp"/> Streams Within the ISO Base Media File Format</cite>
+						(<filepath>ddp_s_devdoc_streamsiniso.pdf</filepath>), Issue 1, Dolby
+					Laboratories (2010), located in the documentation package of the
+					<?oxy_comment_start author="csher" timestamp="20171201T164320-0800" comment="use generic kit or no location"?>system
+					development kit<?oxy_comment_end?>.</li>
+				<!--MAT-->
+				<!--Name of the spec to change with version 2.1.18.-->
+				<li id="doc-long-mat-ref-spec">
+					<cite id="doc_mat-ref-spec">Dolby Metadata-Enhanced Audio
+						Transmission<?oxy_comment_start author="jlipn" timestamp="20190314T132842+0100" comment="Reference Specification &gt; Specification"?>
+						Specification<?oxy_comment_end?></cite>, located in the documentation
+					package of the Implementation development kit.</li>
+				<!--Version below for MS12 IDK documentation-->
+				<li id="doc-long-mat-ref-spec_for_MS12">
+					<cite>Dolby Metadata-Enhanced Audio
+						Transmission<?oxy_comment_start author="jlipn" timestamp="20190314T134609+0100" comment="Reference Specification &gt; Specification"?>
+						Specification<?oxy_comment_end?></cite>, located in the documentation
+					package of the Dolby Metadata-Enhanced Audio Transmission (MAT) Implementation
+					Development Kit.</li>
+				<li id="doc_long_oam_spec">
+					<cite>Object Audio Metadata Specification</cite>, available from Dolby on
+					request.</li>
+				<!-- I added this item because I need to cite the doc but not a kit. I think we need an adjustable mechanism (like conref push) instead of creating two entries for every doc. Or maybe an "in this kit" key -->
+				<li id="doc-long-mat-ref-spec-nokit">
+					<cite id="doc_mat-ref-spec-nokit">Dolby Metadata-Enhanced Audio
+						Transmission<?oxy_comment_start author="jlipn" timestamp="20190314T134552+0100" comment="Reference Specification &gt; Specification"?>
+						Reference Specification<?oxy_comment_end?>
+					</cite>, v2.1.16,
+					<?oxy_comment_start author="csher" timestamp="20171201T163929-0800" comment="Try doc-long-mat-ref-spec instead and just add text to the topic telling where to the spec is avilable."?>available
+					from Dolby<?oxy_comment_end?>.</li>
+				<!-- csher: what I suggest for Dolby docs is not mentioning where the doc is available in the li item. Just add text in the topic that says these specs are available in the kit or available from Dolby, as needed. This is what it would look like-->
+				<li id="doc-long-mat-ref-spec2">
+					<cite id="doc_mat-ref-spec2">Dolby Metadata-Enhanced Audio Transmission
+						Reference<?oxy_comment_start author="jlipn" timestamp="20190314T134600+0100" comment="Reference Specification &gt; Specification"?>
+						Specification<?oxy_comment_end?>
+					</cite>, v2.1.16.</li>
+				<!--TrueHD-->
+				<li id="doc-long-thd-spec">
+					<cite id="doc-thd-spec">Meridian Lossless Packing Technical Reference for FBA
+						and FBB Streams</cite> (<filepath>MLPTechnicalReference.pdf</filepath>),
+					located in the documentation package of the Implementation development kit.</li>
+				<!-- delete duplicate?  -->
+				<li id="doc-long-thd-hdmi-spec">
+					<cite id="doc-thd-hdmi-spec">Dolby TrueHD Transmission over HDMI
+						Interface</cite> (<filepath>AudioTransOverHDMI.pdf</filepath>), located in
+					the documentation package of the Implementation development kit.</li>
+				<li id="doc-long-daudio-hdmi">
+					<cite id="doc-daudio-hdmi">Dolby Audio Transmission over the HDMI
+						Interface</cite>, <filepath>AudioTransOverHDMI.pdf</filepath>.</li>
+				<!-- DOLBY VISION DOCUMENTS AND SPECIFICATIONS  -->
+				<!--######### CHINA #########-->
+				<li id="std_long_china_loudness">
+					<keyword id="std-china-loudness">GY/T 282-2014</keyword>, <cite>Technical
+						requirements for the average loudness and true-peak audio level of digital
+						television programmes (ITU BS.1864: 2010, Operational practices for loudness
+						in the international exchange of digital television programmes, MOD)</cite>. </li>
+				<!--####### AUSTRALIA ######-->
+				<li id="std_long_australia_loudness">
+					<keyword id="std-australia-loudness">OP-59</keyword>, <cite>Free TV Australia
+						Operational Practice OP- 59. Measurement and Management of Loudness in
+						Soundtracks for Television Broadcasting. Issue 3 (July 2016)</cite>.</li>
+				<!-- ######### DOLBY Logos and TM docs ######### -->
+				<!-- MMAUZ: Added the following entry March 6, 2018 -->
+				<!-- These entries should not include the doc location. This should be added to the topic that uses the references. Ideally directly, but we can also set up conref targets if that is desired. -->
+				<li id="doc-long-brand-vision-compatible">
+					<cite id="doc_dlb-brand-vision-compatible">
+						<keyword keyref="doc_brand_vision_compatible"/>
+					</cite> are available from the Dolby Licensee Community portal at <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-brand-atmos">
+					<cite id="doc_dlb-brand-atmos">
+						<keyword keyref="doc_brand_atmos"/></cite> are available from the Dolby
+					Licensee community portal at <xref href="https://www.dolbycustomer.com"
+						format="html" scope="external"/>.</li>
+				<!-- These docs are most likely superseded by the Branding Guidelines - same as reqs -->
+				<li id="doc-long-logotm-ce">
+					<cite id="doc_dlb-logotm-ce-apps">
+						<keyword keyref="doc_logo-ce"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-axon">
+					<cite id="doc_dlb-logotm-axon">
+						<keyword keyref="doc_logo-axon"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-cinema">
+					<cite id="doc_dlb-logotm-cinema">
+						<keyword keyref="doc_logo-cinema"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-cont">
+					<cite id="doc_dlb-logotm-cont">
+						<keyword keyref="doc_logo-content"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-pc">
+					<cite id="doc_dlb-logotm-pc">
+						<keyword keyref="doc_logo-ddp_pc"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-epg">
+					<cite id="doc_dlb-logotm-epg">
+						<keyword keyref="doc_logo-epg"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+				<li id="doc-long-logotm-games">
+					<cite id="doc_dlb-logotm-games">
+						<keyword keyref="doc_logo-games"/>
+					</cite>, Dolby Laboratories, available from <xref
+						href="https://www.dolbycustomer.com" format="html" scope="external"/>.</li>
+			</ul>
+		</section>
+		<section id="section_uyl_5bj_nkb">
+			<title>Dolby Vision specifications</title>
+			<ul id="ul_xzk_jcj_nkb">
+				<!-- Dolby Vision Profiles and Levels -->
+				<li id="doc_long_vision_signaling_profiles">
+					<cite id="doc_vision_signaling_profiles">Dolby Vision Profiles and
+					Levels</cite>, version 1.3.4 or later,
+					<!--available on <xref href="http://Dolby.com" format="html" scope="external">Dolby.com</xref> and-->
+					available to Licensees in the documentation package of the kit.</li>
+				<!-- Dolby Vision Decoder Specification -->
+				<li id="doc_long_vision_decorder_spec">
+					<cite id="doc_vision_decorder_spec">Dolby Vision Consumer Decoder
+						Specification</cite>, version 1.1, available to Licensees and located in the
+					documentation package of the kit.</li>
+				<!--Dolby Vision Metadata for Source and Sink Connections Specification -->
+				<li id="doc_long_vision_metadata_connection_spec">
+					<cite id="doc_vision_metadata_connection_spec">Dolby Vision Metadata Structure
+						for Source and Sink Connections Specification</cite>, version 1.2.1, located
+					in the documentation package of the kit.</li>
+				<!-- Dolby Vision Device Configuration File Specification -->
+				<li id="doc_long_vision_config_spec">
+					<cite id="doc_vision_config_spec">Dolby Vision Device Configuration File
+						Specification</cite>, located in the documentation package of the kit.</li>
+				<!-- Dolby Vision HDMI Transmission 2.1 Specification -->
+				<li id="doc_long_vision_hdmi21_spec">
+					<cite id="doc_vision_hdmi21_spec">Dolby Vision HDMI 2.1 Transmission
+						Specification</cite>, version 1.0.1, located in the documentation package of
+					the kit.</li>
+				<!-- Dolby Vision and AV1 Specification -->
+				<li id="doc_long_vision_av1_spec">
+					<cite id="doc_vision_av1_spec">Dolby Vision and AV1 Specification</cite>,
+					located in the documentation package of the kit.</li>
+				<!-- Dolby Vision HDMI Transmission Specification -->
+				<li id="doc_long_vision_hdmi_spec">
+					<cite id="doc_vision_hdmi_spec">Dolby Vision HDMI Transmission
+						Specification</cite>, version 4.4.1, located in the documentation package of
+					the kit.</li>
+				<!--Dolby Vision DisplayPort transmission Specification -->
+				<li id="doc_long_vision_dp_spec">
+					<cite id="doc_vision_dp_spec">Dolby Vision DisplayPort Transmission
+						Specification</cite>, version 1.2, located in the documentation package of
+					the kit.</li>
+				<!-- Note: This document was renamed to drop the "over" a long time ago, so just making that official. -->
+				<!-- Dolby Vision bitstreams within the ISO base media file format -->
+				<li id="doc_long_vision_signaling_ISO_spec">
+					<cite id="doc_vision_signaling_ISO_spec">Dolby Vision Bitstreams Within the ISO
+						Base Media File Format</cite>, version 2.1.2
+						(<filepath>Dolby_Vision_Bitstreams_Within_the_ISO_Base_Media_File_Format_v2_0_12Dec2017.pdf</filepath>),
+					located in the documentation package of the kit.</li>
+				<!-- Dolby Vision bitstreams within the MPEG‑2 transport stream format -->
+				<li id="doc_long_vision_signaling_mpeg2_spec">
+					<cite id="doc_vision_signaling_mpeg2_spec">Dolby Vision Bitstreams Within the
+						MPEG‑2 Transport Stream Format</cite>, version 1.2
+						(<filepath>Dolby_Vision_Streams_in_MPEG-2_Transport_Stream_Multiplex_v1_2.pdf</filepath>),
+					located in the documentation package of the kit</li>
+				<!-- DUPLICATE OF Dolby Vision bitstreams within the MPEG‑2 transport stream format (MMAUZ 12/12/2017) -->
+				<li id="doc_long_vision_signaling_mpeg2_spec2"><cite
+						id="doc_vision_signaling_mpeg2_spec2">Dolby Vision Bitstreams Within the
+						MPEG‑2 Transport Stream Format</cite>, available from Dolby.</li>
+				<!-- Dolby Vision Signaling in HTML 5 -->
+				<li id="doc_long_vision_signaling_HTML5">
+					<cite id="doc_vision_signaling_HTML5">Dolby Vision Signaling in HTML 5</cite>,
+					version 1.1 (<filepath>Dolby_Vision_Signaling_in_HTML5_v1.1.pdf</filepath>),
+					located in the documentation package of the kit</li>
+				<!-- Dolby Vision Signaling in MPEG-DASH -->
+				<li id="doc_long_vision_signaling_mpeg_dash">
+					<cite id="doc_vision_signaling_mpeg_dash">Dolby Vision Streams Within the
+						MPEG-DASH Format</cite>, version 2.2, located in the documentation package
+					of the kit</li>
+				<!-- Dolby Vision Signaling in HLS -->
+				<li id="doc_long_vision_signaling_hls">
+					<cite id="doc_vision_signaling_hls">Dolby Vision Streams Within the HTTP Live
+						Streaming Format</cite>, version 2.0, located in the documentation package
+					of the kit</li>
+				<!-- Dolby Vision Android Integration -->
+				<li id="doc_long_vision_android_integration">
+					<cite id="doc_vision_android_integration">Dolby Vision for Android Device
+						Integration Manual</cite>, version 1.0, located in the documentation package
+					of the kit</li>
+				<!-- Dolby Vision VES Muxing Specification -->
+				<li id="doc_long_vision_ves_muxing_spec">
+					<cite id="doc_vision_ves_muxing_spec">Dolby Vision Video Elementary Stream
+						Multiplexing Specification</cite>, available to Licensees and located in the
+					documentation package of the kit.</li>
+				<li id="doc_long_vision_ves_muxing_spec2">
+					<cite id="doc_vision_ves_muxing_spec2">Dolby Vision Video Elementary Stream
+						Multiplexing Specification</cite>
+						(<filepath>dovi_proenc_ves_muxing_spec.pdf)</filepath>, available from
+					Dolby.</li>
+			</ul>
+		</section>
+		<section id="section_oms_vbj_nkb">
+			<title>Dolby Vision documentation</title>
+			<ul>
+				<!--Available Consumer Devices for Dolby Vision Testing-->
+				<!-- Dolby Vision Professional Encoder System Development Kit Development Manual -->
+				<li id="doc_long_vision_proenc_sw_int_manual">
+					<cite id="doc_vision_proenc_sw_int_manual">Dolby Vision Professional Encoder
+						Software Development Kit Development Manual</cite>
+						(<filepath>DolbyVisionProfessionalEncoderSIDM.pdf</filepath>), located in
+					the documentation package of the kit.</li>
+				<!-- Dolby Player Single & Dual Head Dolby Vision Playback (Version 1.01, Oct 21, 2014) -->
+				<li id="doc_long_vision_player">
+					<cite id="doc_vision_player">Dolby Player Single- and Dual-Head Dolby Vision
+						Playback (Version 1.01, Oct 21, 2014)</cite>
+						(<filepath>dolby_player_dolby_vision_notes.pdf</filepath>), located in the
+					documentation package of the kit.</li>
+				<!-- Dolby Universal Player User's Guide -->
+				<li id="doc_long_player_ug">
+					<cite id="doc_player_ug">Dolby Universal Player User's Guide</cite>
+						(<filepath>Dolby_Player_Help.pdf</filepath>), located in the documentation
+					package of the kit.</li>
+				<!--Available Consumer Devices for Dolby Vision Testing-->
+				<li id="doc_long_vision_available_consumer_devices">
+					<cite id="doc_vision_available_consumer_devices">Available Consumer Devices for
+						Dolby Vision Testing</cite>, version 1.1
+						(<filepath>AvailableConsumerDevicesForDolbyVisionTesting.pdf</filepath>),
+					located in the documentation package of the kit</li>
+				<!--Dolby Vision Devices for Compatibility Testing-->
+				<!-- NOTE 5/10/18: The preceding document (without the word compatibility in the title) is different from this document, which does have the word in its title. This document is specific to the AVR compatibility kit but may be used for future kits -->
+				<li id="doc_long_vision_available_consumer_devices_dovi_compatible">
+					<cite id="doc_vision_available_consumer_devices_dovi_compatible">Dolby Vision
+						Devices for Compatibility Testing</cite>, version 1.0
+						(<filepath>DolbyVisionDevicesforCompatibilityTesting.pdf</filepath>),
+					located in the documentation package of the kit.</li>
+				<!-- Dolby Vision Enhancement Layer Encoder Integration Requirements -->
+				<li id="doc_long_vision_enhancement_layer_spec">
+					<cite id="doc_vision_enhancement_layer_spec">Dolby Vision Enhancement Layer
+						Encoder Integration Requirements</cite>
+						(<filepath>dovi_proenc_EL_spec.pdf</filepath>), located in the documentation
+					package of the kit.</li>
+				<!-- Enhancement Layer Processor CLI spec -->
+				<li id="doc_long_vision_el_proc_cli_spec">
+					<cite id="doc_vision_el_proc_cli_spec">Enhancement Layer Processor CLI
+						Specification, Version 0.2</cite>
+						(<filepath>ELProcessorCLIOptions.docx</filepath>), located in the
+					documentation package of the kit.</li>
+				<!-- Dolby Vision Metadata Extraction Command Line -->
+				<li id="doc_long_vision_md_extract">
+					<cite id="doc_vision_md_extract">Dolby Vision Metadata Extraction Command
+						Line</cite> (<filepath>ExtractMetadata_CLIOptions.docx</filepath>), located
+					in the documentation package of the kit.</li>
+				<!-- Source Fragmentation CLI -->
+				<li id="doc_long_vision_source_frag">
+					<cite id="doc_vision_source_frag">Source Fragmentation CLI, Version 0.1</cite>
+						(<filepath>source_fragmentation_CLIOptions.docx</filepath>), located in the
+					documentation package of the kit.</li>
+				<!-- Nalu parser -->
+				<li id="doc_long_vision_nalu_parser">
+					<cite id="doc_vision_nalu_parser">NAL Unit Parser, Version 1.1.0</cite>
+						(<filepath>NALUParser.docx</filepath>), located in the documentation package
+					of the kit.</li>
+				<!-- Dolby Vision User Experience Guidelines -->
+				<li id="doc_long_vision_ui_guidelines">
+					<cite id="doc_vision_ui_guidelines">Dolby Vision User Experience
+						Guidelines</cite>, Issue 1.3, located in the documentation package of the
+					kit</li>
+				<!-- Dolby Vision and Dolby Atmos User Experience Guidelines -->
+				<li id="doc_long_vision_atmos_ux_guidelines">
+					<cite id="doc_vision_atmos_ux_guidelines">Dolby Vision and Dolby Atmos User
+						Experience (UX) Guidelines</cite>, version 2.1.2, available from the Dolby
+					Licensee Community portal at <xref href="https://customer.dolby.com/"
+						format="html" scope="external"/></li>
+			</ul>
+		</section>
+		<section id="section_vqp_xbj_nkb">
+			<title>Dolby branding guidelines</title>
+			<p>
+				<ul>
+					<li id="doc-long-brand-audio">
+						<cite id="doc_dlb-brand-audio">
+							<keyword keyref="doc_brand_audio"/>
+						</cite> are available from the Dolby Licensee Community portal at <xref
+							href="https://customer.dolby.com" format="html" scope="external"/>.</li>
+					<li id="doc-long-brand-vision">
+						<cite id="doc_dlb-brand-vision">
+							<keyword keyref="doc_brand_vision"/>
+						</cite> are available from the Dolby Licensee Community portal at <xref
+							href="https://customer.dolby.com" format="html" scope="external"/>.</li>
+					<!--Dolby Vision™ Brand Guidelines-->
+					<li id="doc_long_vision_Brand_guidelines"><cite id="doc_vision_Brand_guidelines"
+							>Dolby Vision Brand Guidelines</cite>, version 3.0, located in the
+						documentation package of the kit.</li>
+				</ul>
+			</p>
+		</section>
+		<section id="section_zwz_zx4_vfc">
+			<title>Dolby E ADM and S-ADM profile</title>
+			<p>
+				<ul id="ul_of1_by4_vfc">
+					<li id="doc-long-adm-profile-1_2"><cite>Dolby E ADM and S-ADM profile for
+							emission</cite> v1.2, located in the documentation package of the <cite>
+							Dolby Repository File Format SDK Dolby E Supplemental v1.0.3</cite> kit,
+						available from <xref href="https://customer.dolby.com" format="html"
+							scope="external"/>. </li>
+					<li id="doc-long-adm-impl-guide-1_5"><cite>Dolby E ADM and S-ADM profile for
+							emission Implementation Guide</cite> v1.5, located in the documentation
+						package of the <cite> Dolby Repository File Format SDK Dolby E Supplemental
+							v1.0.3</cite> kit, available from <xref
+							href="https://customer.dolby.com" format="html" scope="external"/>.
+					</li>
+				</ul>
+			</p>
+		</section>
+	</refbody>
+</reference>
